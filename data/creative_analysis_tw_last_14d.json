@@ -1605,7 +1605,7 @@
     },
     {
       "key": "tw존박랩Ⅰ_ANP",
-      "rank_note": "top",
+      "rank_note": "bottom",
       "roas": 2.22,
       "spend": 922234.0,
       "ctr": 2.43,
@@ -1846,14 +1846,45 @@
         48.3
       ],
       "transcript": "주문 잘 들어갔을까요? 랩으로 흠정 좀 하겠습니다 헤이 헤이 헤이 헤이 안녕하세요 주문 좀 받아주세요 똥배지우개 트위스터로 주세요 발바닥 결자리는 3mm까지 눌리는 지요 허리는 115도까지 돌아가는 건지요 저는 요즘 뱃살이 너무 불어요 효과 봐야 되니까 정품인지 꼭 확인해 주세요 그럼 빨리 보내주세요 I heard about a twister 조회수가 so high 얼마나 핫한지 보러 왔지 they call it 아큐스터 left twist right twist don't forget the one plus one 일턴 사근 동시 작업 I'm lovin' it 나의 쌀은 요거트 말고 지하 트위스트 대신 정품 써야 돼 작동은 blacklist 어디든 상관 없지 아큐스터 노아 둘 자리 딱 일주일만 So show me the one plus one twister",
-      "analyzed": false,
-      "base": {},
-      "audio": {},
-      "visual": {},
-      "target": {},
-      "trust": {},
-      "one_liner": "",
-      "why": ""
+      "analyzed": true,
+      "base": {
+        "hook_type": "뮤지컬/랩 주문 상황극",
+        "first_3s": "3D 캐릭터 커플이 매장에 들어오며 '주문 잘 들어갔을까요?'",
+        "appeal_angle": "1+1 정품 트위스터(뱃살)",
+        "cta": "1+1 딱 일주일만",
+        "keywords": [
+          "랩",
+          "똥배지우개",
+          "115도",
+          "1+1",
+          "정품"
+        ]
+      },
+      "audio": {
+        "opening_line": "주문 잘 들어갔을까요? 랩으로 흥정 좀 하겠습니다",
+        "voice_style": "AI 랩/노래",
+        "narration_mode": "음악(랩)"
+      },
+      "visual": {
+        "format": "AI 3D 캐릭터 뮤직비디오(매장 세트)",
+        "mechanism_viz": "없음",
+        "before_after": "없음",
+        "subtitle_style": "노란 중앙 자막"
+      },
+      "target": {
+        "gender": "여성",
+        "age": "20대~30대",
+        "segment": "MZ 재미 소비층",
+        "appeal_axis": "재미·브랜드 각인"
+      },
+      "trust": {
+        "evidence": "없음",
+        "refund": "없음",
+        "discount": "1+1",
+        "compliance": "정품 강조 외 특이 리스크 없음"
+      },
+      "one_liner": "매장 상황극 랩으로 브랜드명과 1+1을 반복 각인하는 엔터테인먼트형 — 재미는 있지만 왜 필요한지는 설명이 거의 없다.",
+      "why": "음악형은 시청 유지엔 유리하나 고민(뱃살) 공감·메커니즘이 얕아 구매 의향 전환이 약함. 대물량 대비 저효율이면 브랜딩용으로 분리 검토."
     },
     {
       "key": "tw뷰티혜찡PPL_T",
