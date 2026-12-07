@@ -2,7 +2,7 @@
   "code": "am",
   "product": "아치핀 맥스",
   "range": "last_90d",
-  "generated": "2026-12-03",
+  "generated": "2026-12-07",
   "criteria": "유의미 지출(제한없음↑, 제품 규모 자동조정) 소재 중 → 🏆상위=지출가중 ROAS(ROAS×√지출) 상위(지출 크고 ROAS 높은 검증된 승자), 📉하위=순수 ROAS 낮은 소재(지출 무관 실패작). 지출 적은 고ROAS는 상·하위 어디에도 안 넣고 '판단 보류'로 제외. '통합'=3매체 합산, '메타/틱톡/구글'=각 매체 독립 선정(그 매체 지출 50만↑). 영상 원본 매칭분만, PPL·이미지 제외.",
   "platforms": [
     "meta",
@@ -30,29 +30,29 @@
       "key": "am맥스업글Ⅵ_T",
       "rank_note": "top",
       "roas": 1.88,
-      "spend": 42747762.0,
-      "ctr": 1.65,
-      "cvr": 5.29,
-      "cpa": 24810,
-      "purchases": 1723.0,
-      "real_rev": 52014600,
-      "real_orders": 1176,
-      "real_spend": 42747762.0,
+      "spend": 39945049.0,
+      "ctr": 1.68,
+      "cvr": 5.24,
+      "cpa": 24780,
+      "purchases": 1612.0,
+      "real_rev": 48697200,
+      "real_orders": 1104,
+      "real_spend": 39945049.0,
       "real_roas": 1.22,
       "platforms": [
         "meta"
       ],
       "platform_metrics": {
         "meta": {
-          "spend": 42747762.0,
-          "revenue": 80576205.0,
+          "spend": 39945049.0,
+          "revenue": 75029598.0,
           "roas": 1.88,
-          "ctr": 1.65,
-          "cvr": 5.29,
-          "cpa": 24810,
-          "purchases": 1723.0,
-          "hook_rate": 23.0,
-          "hold_rate": 34.0,
+          "ctr": 1.68,
+          "cvr": 5.24,
+          "cpa": 24780,
+          "purchases": 1612.0,
+          "hook_rate": 23.1,
+          "hold_rate": 33.9,
           "play50": null,
           "completion": null,
           "ret_curve": [
@@ -63,7 +63,7 @@
             19,
             16,
             14,
-            12,
+            13,
             11,
             11,
             10,
@@ -83,116 +83,116 @@
       },
       "demo": {
         "source": "meta",
-        "pur_total": 1723,
-        "imp_total": 1970975,
+        "pur_total": 1612,
+        "imp_total": 1825670,
         "buckets": [
           {
             "age": "18-24",
             "gender": "female",
-            "pur": 86,
-            "imp": 163309
+            "pur": 75,
+            "imp": 148132
           },
           {
             "age": "18-24",
             "gender": "male",
-            "pur": 52,
-            "imp": 113031
+            "pur": 46,
+            "imp": 103958
           },
           {
             "age": "18-24",
             "gender": "unknown",
             "pur": 1,
-            "imp": 3213
+            "imp": 3050
           },
           {
             "age": "25-34",
             "gender": "female",
-            "pur": 211,
-            "imp": 280178
+            "pur": 193,
+            "imp": 259751
           },
           {
             "age": "25-34",
             "gender": "male",
-            "pur": 145,
-            "imp": 195207
+            "pur": 141,
+            "imp": 184399
           },
           {
             "age": "25-34",
             "gender": "unknown",
             "pur": 1,
-            "imp": 3405
+            "imp": 3288
           },
           {
             "age": "35-44",
             "gender": "female",
-            "pur": 335,
-            "imp": 343960
+            "pur": 305,
+            "imp": 312327
           },
           {
             "age": "35-44",
             "gender": "male",
-            "pur": 134,
-            "imp": 178925
+            "pur": 127,
+            "imp": 168126
           },
           {
             "age": "35-44",
             "gender": "unknown",
             "pur": 2,
-            "imp": 2992
+            "imp": 2867
           },
           {
             "age": "45-54",
             "gender": "female",
-            "pur": 418,
-            "imp": 339497
+            "pur": 388,
+            "imp": 312573
           },
           {
             "age": "45-54",
             "gender": "male",
-            "pur": 123,
-            "imp": 155196
+            "pur": 121,
+            "imp": 146145
           },
           {
             "age": "45-54",
             "gender": "unknown",
             "pur": 3,
-            "imp": 2591
+            "imp": 2453
           },
           {
             "age": "55-64",
             "gender": "female",
-            "pur": 123,
-            "imp": 109154
+            "pur": 122,
+            "imp": 102750
           },
           {
             "age": "55-64",
             "gender": "male",
-            "pur": 52,
-            "imp": 53278
+            "pur": 49,
+            "imp": 50283
           },
           {
             "age": "55-64",
             "gender": "unknown",
             "pur": 0,
-            "imp": 724
+            "imp": 692
           },
           {
             "age": "65+",
             "gender": "female",
             "pur": 25,
-            "imp": 14948
+            "imp": 14054
           },
           {
             "age": "65+",
             "gender": "male",
-            "pur": 7,
-            "imp": 11122
+            "pur": 9,
+            "imp": 10589
           },
           {
             "age": "65+",
             "gender": "unknown",
             "pur": 0,
-            "imp": 210
+            "imp": 198
           },
           {
             "age": "Unknown",
@@ -209,7 +209,7 @@
           {
             "age": "Unknown",
             "gender": "unknown",
-            "pur": 5,
+            "pur": 4,
             "imp": 0
           }
         ]
@@ -315,29 +315,29 @@
       "key": "am동일인오다리Ⅲ_T",
       "rank_note": "top",
       "roas": 1.74,
-      "spend": 25020821.0,
-      "ctr": 1.44,
-      "cvr": 5.74,
-      "cpa": 24847,
-      "purchases": 1007.0,
-      "real_rev": 34337800,
-      "real_orders": 819,
-      "real_spend": 25020821.0,
-      "real_roas": 1.37,
+      "spend": 23888832.0,
+      "ctr": 1.47,
+      "cvr": 5.67,
+      "cpa": 24781,
+      "purchases": 964.0,
+      "real_rev": 32229500,
+      "real_orders": 770,
+      "real_spend": 23888832.0,
+      "real_roas": 1.35,
       "platforms": [
         "meta"
       ],
       "platform_metrics": {
         "meta": {
-          "spend": 25020821.0,
-          "revenue": 43577345.0,
+          "spend": 23888832.0,
+          "revenue": 41632845.0,
           "roas": 1.74,
-          "ctr": 1.44,
-          "cvr": 5.74,
-          "cpa": 24847,
-          "purchases": 1007.0,
+          "ctr": 1.47,
+          "cvr": 5.67,
+          "cpa": 24781,
+          "purchases": 964.0,
           "hook_rate": 19.8,
-          "hold_rate": 20.5,
+          "hold_rate": 20.6,
           "play50": null,
           "completion": null,
           "ret_curve": [
@@ -368,122 +368,122 @@
       },
       "demo": {
         "source": "meta",
-        "pur_total": 1007,
-        "imp_total": 1215427,
+        "pur_total": 964,
+        "imp_total": 1158466,
         "buckets": [
           {
             "age": "18-24",
             "gender": "female",
-            "pur": 42,
-            "imp": 102190
+            "pur": 47,
+            "imp": 106306
           },
           {
             "age": "18-24",
             "gender": "male",
             "pur": 7,
-            "imp": 29785
+            "imp": 30333
           },
           {
             "age": "18-24",
             "gender": "unknown",
             "pur": 2,
-            "imp": 751
+            "imp": 780
           },
           {
             "age": "25-34",
-            "gender": "female",
-            "pur": 222,
-            "imp": 300149
-          },
-          {
-            "age": "25-34",
-            "gender": "male",
-            "pur": 46,
-            "imp": 92708
-          },
-          {
-            "age": "25-34",
-            "gender": "unknown",
-            "pur": 1,
-            "imp": 1318
-          },
-          {
-            "age": "35-44",
             "gender": "female",
             "pur": 220,
-            "imp": 222751
+            "imp": 296589
+          },
+          {
+            "age": "25-34",
+            "gender": "male",
+            "pur": 42,
+            "imp": 90624
+          },
+          {
+            "age": "25-34",
+            "gender": "unknown",
+            "pur": 1,
+            "imp": 1347
+          },
+          {
+            "age": "35-44",
+            "gender": "female",
+            "pur": 206,
+            "imp": 203829
           },
           {
             "age": "35-44",
             "gender": "male",
-            "pur": 71,
-            "imp": 91734
+            "pur": 70,
+            "imp": 85233
           },
           {
             "age": "35-44",
             "gender": "unknown",
             "pur": 1,
-            "imp": 1261
+            "imp": 1178
           },
           {
             "age": "45-54",
             "gender": "female",
-            "pur": 205,
-            "imp": 157388
+            "pur": 189,
+            "imp": 144139
           },
           {
             "age": "45-54",
             "gender": "male",
-            "pur": 55,
-            "imp": 81659
+            "pur": 53,
+            "imp": 75253
           },
           {
             "age": "45-54",
             "gender": "unknown",
             "pur": 0,
-            "imp": 1197
+            "imp": 1133
           },
           {
             "age": "55-64",
             "gender": "female",
-            "pur": 88,
-            "imp": 71664
+            "pur": 81,
+            "imp": 65663
           },
           {
             "age": "55-64",
             "gender": "male",
-            "pur": 31,
-            "imp": 38910
+            "pur": 30,
+            "imp": 35845
           },
           {
             "age": "55-64",
             "gender": "unknown",
             "pur": 0,
-            "imp": 535
+            "imp": 505
           },
           {
             "age": "65+",
             "gender": "female",
-            "pur": 10,
-            "imp": 12884
+            "pur": 9,
+            "imp": 11831
           },
           {
             "age": "65+",
             "gender": "male",
             "pur": 3,
-            "imp": 8397
+            "imp": 7738
           },
           {
             "age": "65+",
             "gender": "unknown",
             "pur": 0,
-            "imp": 120
+            "imp": 112
           },
           {
             "age": "Unknown",
             "gender": "female",
             "pur": 0,
-            "imp": 21
+            "imp": 23
           },
           {
             "age": "Unknown",
@@ -1136,30 +1136,30 @@
     {
       "key": "am직접실험Ⅰ_T",
       "rank_note": "bottom",
-      "roas": 0.21,
-      "spend": 22801111.0,
-      "ctr": 4.74,
+      "roas": 0.19,
+      "spend": 22158647.0,
+      "ctr": 4.84,
       "cvr": 0.05,
-      "cpa": 259104,
-      "purchases": 88.0,
-      "real_rev": 225400,
-      "real_orders": 5,
-      "real_spend": 22801111.0,
+      "cpa": 284085,
+      "purchases": 78.0,
+      "real_rev": 127600,
+      "real_orders": 3,
+      "real_spend": 22158647.0,
       "real_roas": 0.01,
       "platforms": [
         "meta"
       ],
       "platform_metrics": {
         "meta": {
-          "spend": 22801111.0,
-          "revenue": 4789800.0,
-          "roas": 0.21,
-          "ctr": 4.74,
+          "spend": 22158647.0,
+          "revenue": 4193700.0,
+          "roas": 0.19,
+          "ctr": 4.84,
           "cvr": 0.05,
-          "cpa": 259104,
-          "purchases": 88.0,
-          "hook_rate": 76.6,
-          "hold_rate": 84.0,
+          "cpa": 284085,
+          "purchases": 78.0,
+          "hook_rate": 77.5,
+          "hold_rate": 84.3,
           "play50": null,
           "completion": null,
           "ret_curve": [
@@ -1190,122 +1190,122 @@
       },
       "demo": {
         "source": "meta",
-        "pur_total": 88,
-        "imp_total": 3645794,
+        "pur_total": 78,
+        "imp_total": 3506527,
         "buckets": [
           {
             "age": "18-24",
             "gender": "female",
-            "pur": 2,
-            "imp": 110897
+            "pur": 1,
+            "imp": 108929
           },
           {
             "age": "18-24",
             "gender": "male",
             "pur": 3,
-            "imp": 121210
+            "imp": 118400
           },
           {
             "age": "18-24",
             "gender": "unknown",
             "pur": 0,
-            "imp": 3002
+            "imp": 3152
           },
           {
             "age": "25-34",
             "gender": "female",
             "pur": 5,
-            "imp": 266271
+            "imp": 260939
           },
           {
             "age": "25-34",
             "gender": "male",
             "pur": 8,
-            "imp": 271999
+            "imp": 266863
           },
           {
             "age": "25-34",
             "gender": "unknown",
             "pur": 0,
-            "imp": 4508
+            "imp": 4618
           },
           {
             "age": "35-44",
             "gender": "female",
             "pur": 7,
-            "imp": 286488
+            "imp": 275898
           },
           {
             "age": "35-44",
             "gender": "male",
             "pur": 11,
-            "imp": 252317
+            "imp": 246435
           },
           {
             "age": "35-44",
             "gender": "unknown",
             "pur": 0,
-            "imp": 3599
+            "imp": 3590
           },
           {
             "age": "45-54",
             "gender": "female",
-            "pur": 13,
-            "imp": 411224
+            "pur": 11,
+            "imp": 391601
           },
           {
             "age": "45-54",
             "gender": "male",
-            "pur": 13,
-            "imp": 371826
+            "pur": 9,
+            "imp": 358731
           },
           {
             "age": "45-54",
             "gender": "unknown",
             "pur": 0,
-            "imp": 5311
+            "imp": 5117
           },
           {
             "age": "55-64",
             "gender": "female",
-            "pur": 12,
-            "imp": 577237
+            "pur": 11,
+            "imp": 549644
           },
           {
             "age": "55-64",
             "gender": "male",
-            "pur": 10,
-            "imp": 461844
+            "pur": 8,
+            "imp": 439115
           },
           {
             "age": "55-64",
             "gender": "unknown",
             "pur": 0,
-            "imp": 8399
+            "imp": 8095
           },
           {
             "age": "65+",
             "gender": "female",
             "pur": 2,
-            "imp": 265045
+            "imp": 254119
           },
           {
             "age": "65+",
             "gender": "male",
             "pur": 2,
-            "imp": 221702
+            "imp": 208581
           },
           {
             "age": "65+",
             "gender": "unknown",
             "pur": 0,
-            "imp": 2911
+            "imp": 2697
           },
           {
             "age": "Unknown",
             "gender": "female",
             "pur": 0,
-            "imp": 3
+            "imp": 2
           },
           {
             "age": "Unknown",
