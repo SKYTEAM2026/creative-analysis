@@ -2,7 +2,7 @@
   "code": "be",
   "product": "벨로컷",
   "range": "last_30d",
-  "generated": "2026-12-07",
+  "generated": "2026-12-10",
   "criteria": "유의미 지출(500,000원↑, 제품 규모 자동조정) 소재 중 → 🏆상위=지출가중 ROAS(ROAS×√지출) 상위(지출 크고 ROAS 높은 검증된 승자), 📉하위=순수 ROAS 낮은 소재(지출 무관 실패작). 지출 적은 고ROAS는 상·하위 어디에도 안 넣고 '판단 보류'로 제외. '통합'=3매체 합산, '메타/틱톡/구글'=각 매체 독립 선정(그 매체 지출 50만↑). 영상 원본 매칭분만, PPL·이미지 제외.",
   "platforms": [
     "meta",
@@ -14,54 +14,39 @@
     {
       "key": "be차이비교Ⅲ_AI",
       "rank_note": "top",
-      "roas": 5.97,
-      "spend": 1942034.0,
-      "ctr": 0.8,
-      "cvr": 1.52,
-      "cpa": 20963,
-      "purchases": 92.64169100000001,
-      "real_rev": 1359000,
-      "real_orders": 12,
-      "real_spend": 1942034.0,
+      "roas": 5.59,
+      "spend": 1473457.0,
+      "ctr": 0.79,
+      "cvr": 1.24,
+      "cpa": 22860,
+      "purchases": 64.455163,
+      "real_rev": 1037000,
+      "real_orders": 9,
+      "real_spend": 1473457.0,
       "real_roas": 0.7,
       "platforms": [
-        "google",
-        "meta"
+        "google"
       ],
       "platform_metrics": {
         "google": {
-          "spend": 1942034.0,
-          "revenue": 11591532.0,
-          "roas": 5.97,
-          "ctr": 0.8,
-          "cvr": 1.52,
-          "cpa": 20963,
-          "purchases": 92.64169100000001,
+          "spend": 1473457.0,
+          "revenue": 8240760.0,
+          "roas": 5.59,
+          "ctr": 0.79,
+          "cvr": 1.24,
+          "cpa": 22860,
+          "purchases": 64.455163,
           "hook_rate": null,
           "hold_rate": null,
-          "play50": 5.1,
+          "play50": 4.8,
           "completion": 2.1,
           "ret_curve": [
             100.0,
-            9.5,
-            5.1,
-            3.1,
+            9.0,
+            4.8,
+            3.0,
             2.1
           ]
-        },
-        "meta": {
-          "spend": 0.0,
-          "revenue": 0.0,
-          "roas": null,
-          "ctr": null,
-          "cvr": null,
-          "cpa": null,
-          "purchases": 0.0,
-          "hook_rate": null,
-          "hold_rate": null,
-          "play50": null,
-          "completion": null,
-          "ret_curve": null
         }
       },
       "demo": null,
@@ -166,39 +151,39 @@
     {
       "key": "be생기는일Ⅰ_AI",
       "rank_note": "top",
-      "roas": 4.9,
-      "spend": 3784765.0,
-      "ctr": 0.99,
-      "cvr": 1.4,
-      "cpa": 25618,
-      "purchases": 147.737575,
-      "real_rev": 2543000,
-      "real_orders": 22,
-      "real_spend": 3784765.0,
-      "real_roas": 0.67,
+      "roas": 5.12,
+      "spend": 2616491.0,
+      "ctr": 0.97,
+      "cvr": 1.24,
+      "cpa": 25388,
+      "purchases": 103.060146,
+      "real_rev": 1842000,
+      "real_orders": 16,
+      "real_spend": 2616491.0,
+      "real_roas": 0.7,
       "platforms": [
         "google",
         "meta"
       ],
       "platform_metrics": {
         "google": {
-          "spend": 3784765.0,
-          "revenue": 18534592.0,
-          "roas": 4.9,
-          "ctr": 0.99,
-          "cvr": 1.4,
-          "cpa": 25618,
-          "purchases": 147.737575,
+          "spend": 2616491.0,
+          "revenue": 13401182.0,
+          "roas": 5.12,
+          "ctr": 0.97,
+          "cvr": 1.24,
+          "cpa": 25388,
+          "purchases": 103.060146,
           "hook_rate": null,
           "hold_rate": null,
-          "play50": 10.1,
-          "completion": 4.9,
+          "play50": 11.1,
+          "completion": 5.8,
           "ret_curve": [
             100.0,
-            18.5,
-            10.1,
-            7.2,
-            4.9
+            20.1,
+            11.1,
+            8.2,
+            5.8
           ]
         },
         "meta": {
@@ -319,15 +304,15 @@
     {
       "key": "be해골쓰리Ⅲ_AI",
       "rank_note": "top",
-      "roas": 4.01,
-      "spend": 4579538.0,
-      "ctr": 0.77,
-      "cvr": 1.93,
-      "cpa": 29930,
-      "purchases": 153.00740199999998,
-      "real_rev": 5584900,
-      "real_orders": 50,
-      "real_spend": 4579538.0,
+      "roas": 4.13,
+      "spend": 4135758.0,
+      "ctr": 0.75,
+      "cvr": 1.95,
+      "cpa": 29331,
+      "purchases": 141.001861,
+      "real_rev": 5044900,
+      "real_orders": 45,
+      "real_spend": 4135758.0,
       "real_roas": 1.22,
       "platforms": [
         "google",
@@ -335,106 +320,41 @@
       ],
       "platform_metrics": {
         "google": {
-          "spend": 4467421.0,
-          "revenue": 18370755.0,
-          "roas": 4.11,
-          "ctr": 0.76,
-          "cvr": 1.96,
-          "cpa": 29197,
-          "purchases": 153.00740199999998,
+          "spend": 4135758.0,
+          "revenue": 17072307.0,
+          "roas": 4.13,
+          "ctr": 0.75,
+          "cvr": 1.95,
+          "cpa": 29331,
+          "purchases": 141.001861,
           "hook_rate": null,
           "hold_rate": null,
-          "play50": 18.9,
-          "completion": 14.1,
+          "play50": 19.4,
+          "completion": 14.5,
           "ret_curve": [
             100.0,
-            25.4,
-            18.9,
-            16.0,
-            14.1
+            26.0,
+            19.4,
+            16.5,
+            14.5
           ]
         },
         "meta": {
-          "spend": 112117.0,
+          "spend": 0.0,
           "revenue": 0.0,
-          "roas": 0.0,
-          "ctr": 6.17,
-          "cvr": 0.0,
+          "roas": null,
+          "ctr": null,
+          "cvr": null,
           "cpa": null,
           "purchases": 0.0,
-          "hook_rate": 60.8,
-          "hold_rate": 56.2,
+          "hook_rate": null,
+          "hold_rate": null,
           "play50": null,
           "completion": null,
-          "ret_curve": [
-            100,
-            90,
-            74,
-            63,
-            54,
-            48,
-            44,
-            41,
-            40,
-            38,
-            38,
-            37,
-            36,
-            36,
-            36,
-            36,
-            24,
-            18,
-            16,
-            8,
-            4,
-            0
-          ]
+          "ret_curve": null
         }
       },
-      "demo": {
-        "source": "meta",
-        "pur_total": 0,
-        "imp_total": 1474,
-        "buckets": [
-          {
-            "age": "18-24",
-            "gender": "female",
-            "pur": 0,
-            "imp": 18
-          },
-          {
-            "age": "25-34",
-            "gender": "female",
-            "pur": 0,
-            "imp": 59
-          },
-          {
-            "age": "35-44",
-            "gender": "female",
-            "pur": 0,
-            "imp": 261
-          },
-          {
-            "age": "45-54",
-            "gender": "female",
-            "pur": 0,
-            "imp": 685
-          },
-          {
-            "age": "55-64",
-            "gender": "female",
-            "pur": 0,
-            "imp": 379
-          },
-          {
-            "age": "65+",
-            "gender": "female",
-            "pur": 0,
-            "imp": 72
-          }
-        ]
-      },
+      "demo": null,
       "duration": 50.8,
       "frames": [
         "f00_0.1s.jpg",
@@ -1094,74 +1014,74 @@
     {
       "key": "be핵심기술Ⅰ_AI",
       "rank_note": "top",
-      "roas": 1.84,
-      "spend": 4480998.0,
-      "ctr": 1.45,
-      "cvr": 1.12,
-      "cpa": 67237,
-      "purchases": 66.644977,
-      "real_rev": 3786000,
-      "real_orders": 35,
-      "real_spend": 4480998.0,
-      "real_roas": 0.84,
+      "roas": 1.85,
+      "spend": 3816962.0,
+      "ctr": 1.33,
+      "cvr": 1.22,
+      "cpa": 66698,
+      "purchases": 57.227278,
+      "real_rev": 3385000,
+      "real_orders": 32,
+      "real_spend": 3816962.0,
+      "real_roas": 0.89,
       "platforms": [
         "google",
         "meta"
       ],
       "platform_metrics": {
         "google": {
-          "spend": 1069694.0,
-          "revenue": 4536748.0,
-          "roas": 4.24,
-          "ctr": 0.61,
-          "cvr": 1.56,
-          "cpa": 32767,
-          "purchases": 32.644977,
+          "spend": 880274.0,
+          "revenue": 4073541.0,
+          "roas": 4.63,
+          "ctr": 0.59,
+          "cvr": 1.68,
+          "cpa": 30118,
+          "purchases": 29.227278,
           "hook_rate": null,
           "hold_rate": null,
-          "play50": 5.6,
-          "completion": 4.0,
+          "play50": 5.7,
+          "completion": 4.1,
           "ret_curve": [
             100.0,
-            7.8,
-            5.6,
-            4.7,
-            4.0
+            7.9,
+            5.7,
+            4.8,
+            4.1
           ]
         },
         "meta": {
-          "spend": 3411304.0,
-          "revenue": 3715000.0,
-          "roas": 1.09,
-          "ctr": 5.61,
-          "cvr": 0.89,
-          "cpa": 100332,
-          "purchases": 34.0,
-          "hook_rate": 51.8,
-          "hold_rate": 50.6,
+          "spend": 2936688.0,
+          "revenue": 2996000.0,
+          "roas": 1.02,
+          "ctr": 5.08,
+          "cvr": 0.95,
+          "cpa": 104882,
+          "purchases": 28.0,
+          "hook_rate": 48.5,
+          "hold_rate": 47.7,
           "play50": null,
           "completion": null,
           "ret_curve": [
             100,
-            83,
-            62,
-            53,
-            45,
-            41,
+            82,
+            59,
+            49,
+            42,
             38,
-            34,
-            33,
-            32,
+            35,
             31,
             30,
             29,
             28,
-            28,
-            28,
-            22,
-            18,
+            27,
+            26,
+            25,
+            25,
+            25,
+            20,
             17,
-            8,
+            15,
+            7,
             3,
             0
           ]
@@ -1169,14 +1089,14 @@
       },
       "demo": {
         "source": "meta",
-        "pur_total": 34,
-        "imp_total": 68174,
+        "pur_total": 28,
+        "imp_total": 57876,
         "buckets": [
           {
             "age": "18-24",
             "gender": "female",
             "pur": 1,
-            "imp": 1235
+            "imp": 804
           },
           {
             "age": "18-24",
@@ -1194,7 +1114,7 @@
             "age": "25-34",
             "gender": "female",
             "pur": 0,
-            "imp": 4146
+            "imp": 3214
           },
           {
             "age": "25-34",
@@ -1212,7 +1132,7 @@
             "age": "35-44",
             "gender": "female",
             "pur": 2,
-            "imp": 8963
+            "imp": 7080
           },
           {
             "age": "35-44",
@@ -1229,8 +1149,8 @@
           {
             "age": "45-54",
             "gender": "female",
-            "pur": 13,
-            "imp": 20219
+            "pur": 9,
+            "imp": 16528
           },
           {
             "age": "45-54",
@@ -1247,8 +1167,8 @@
           {
             "age": "55-64",
             "gender": "female",
-            "pur": 12,
-            "imp": 12951
+            "pur": 10,
+            "imp": 10130
           },
           {
             "age": "55-64",
@@ -1266,7 +1186,7 @@
             "age": "65+",
             "gender": "female",
             "pur": 0,
-            "imp": 2098
+            "imp": 1558
           },
           {
             "age": "65+",
