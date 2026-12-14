@@ -5618,7 +5618,7 @@
     },
     {
       "key": "tw죄송하고Ⅰ_ANP",
-      "rank_note": "bottom",
+      "rank_note": "top",
       "roas": 0.86,
       "spend": 1265709.0,
       "ctr": 4.3,
@@ -5844,14 +5844,46 @@
         57.0
       ],
       "transcript": "",
-      "analyzed": false,
-      "base": {},
-      "audio": {},
-      "visual": {},
-      "target": {},
-      "trust": {},
-      "one_liner": "",
-      "why": ""
+      "analyzed": true,
+      "base": {
+        "hook_type": "사과문 패러디(허위 품절 사과)",
+        "first_3s": "AI 인물 수십 명이 단상에 아큐스터를 들고 고개 숙이는 장면 + 빨간 자막 '죄송하고 송구스럽습니다'",
+        "appeal_angle": "복부 관리(독소·지방 배출 메커니즘) + 마감 긴급성",
+        "cta": "오늘까지입니다",
+        "keywords": [
+          "사과문패러디",
+          "AI인물",
+          "복부관리",
+          "품절긴급성",
+          "지방세포3D",
+          "무음자막"
+        ]
+      },
+      "audio": {
+        "opening_line": "(무음, 자막) 죄송하고 송구스럽습니다",
+        "voice_style": "내레이션 없음(BGM+자막)",
+        "narration_mode": "자막 전용"
+      },
+      "visual": {
+        "format": "AI_애니+3D",
+        "mechanism_viz": "노란 지방세포 3D 클로즈업으로 '내보낸다' 시각화",
+        "before_after": "없음",
+        "subtitle_style": "빨간 굵은 자막 중앙 + 하단 'AI 생성 가상인물' 디스클레이머"
+      },
+      "target": {
+        "gender": "무관",
+        "age": "30~50대",
+        "segment": "복부 관리",
+        "appeal_axis": "뱃살"
+      },
+      "trust": {
+        "evidence": "없음(메커니즘 비주얼만)",
+        "refund": "",
+        "discount": "오늘까지 마감",
+        "compliance": "⚠ 품절·사과 서사 자체가 허위 긴급성 연출. 지방세포 배출 3D는 효능 암시"
+      },
+      "one_liner": "단체 사과 패러디로 시선을 끄는 AI 무음 자막형. 첫 장면 임팩트는 강하지만 제품 설명은 3D 비주얼에만 기댄다",
+      "why": "'왜 사과하지?'라는 궁금증이 스크롤을 멈추게 하고 무음이라 사운드 꺼진 피드에서도 읽힌다. 다만 클릭 대비 설득 장치가 얇아 기간에 따라 상하위가 갈린다"
     },
     {
       "key": "tw그만비틀어Ⅰ_T",
