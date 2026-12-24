@@ -33,10 +33,10 @@
       "cvr": 7.54,
       "cpa": 9651,
       "purchases": 250.554859,
-      "real_rev": 3222800,
-      "real_orders": 63,
+      "real_rev": 4032000,
+      "real_orders": 80,
       "real_spend": 2418213.0,
-      "real_roas": 1.33,
+      "real_roas": 1.67,
       "platforms": [
         "google"
       ],
@@ -171,10 +171,10 @@
       "cvr": 5.17,
       "cpa": 12045,
       "purchases": 299.784496,
-      "real_rev": 5220000,
-      "real_orders": 102,
+      "real_rev": 5829600,
+      "real_orders": 114,
       "real_spend": 3610829.0,
-      "real_roas": 1.45,
+      "real_roas": 1.61,
       "platforms": [
         "google",
         "meta"
@@ -455,10 +455,10 @@
       "cvr": 5.78,
       "cpa": 12896,
       "purchases": 71.16405,
-      "real_rev": 1392900,
-      "real_orders": 26,
+      "real_rev": 949900,
+      "real_orders": 18,
       "real_spend": 917720.0,
-      "real_roas": 1.52,
+      "real_roas": 1.04,
       "platforms": [
         "google",
         "meta"
@@ -609,10 +609,10 @@
       "cvr": 6.47,
       "cpa": 13826,
       "purchases": 45.043296,
-      "real_rev": 718400,
-      "real_orders": 15,
+      "real_rev": 795200,
+      "real_orders": 16,
       "real_spend": 622763.0,
-      "real_roas": 1.15,
+      "real_roas": 1.28,
       "platforms": [
         "google",
         "meta"
@@ -899,10 +899,10 @@
       "cvr": 3.23,
       "cpa": 15682,
       "purchases": 282.968709,
-      "real_rev": 4236500,
-      "real_orders": 77,
+      "real_rev": 3886300,
+      "real_orders": 71,
       "real_spend": 4437388.0,
-      "real_roas": 0.95,
+      "real_roas": 0.88,
       "platforms": [
         "google",
         "meta"
@@ -1186,10 +1186,10 @@
       "cvr": 2.07,
       "cpa": 15537,
       "purchases": 616.742935,
-      "real_rev": 13220000,
-      "real_orders": 254,
+      "real_rev": 15221700,
+      "real_orders": 292,
       "real_spend": 9582579.0,
-      "real_roas": 1.38,
+      "real_roas": 1.59,
       "platforms": [
         "google",
         "meta",
@@ -1498,10 +1498,10 @@
       "cvr": 3.79,
       "cpa": 16814,
       "purchases": 180.276682,
-      "real_rev": 3342600,
-      "real_orders": 62,
+      "real_rev": 2867700,
+      "real_orders": 54,
       "real_spend": 3031124.0,
-      "real_roas": 1.1,
+      "real_roas": 0.95,
       "platforms": [
         "google"
       ],
@@ -1634,10 +1634,10 @@
       "cvr": 3.91,
       "cpa": 16774,
       "purchases": 53.136986,
-      "real_rev": 1093600,
-      "real_orders": 20,
+      "real_rev": 2260100,
+      "real_orders": 42,
       "real_spend": 891328.0,
-      "real_roas": 1.23,
+      "real_roas": 2.54,
       "platforms": [
         "google",
         "meta",
@@ -1889,14 +1889,47 @@
         20.7
       ],
       "transcript": "돌려라 돌려라 아퀴스터 돌려라 167개 지압 밟고 5분 트위스트 left and right 딱 5분 돌렁이던 뱃살 전부 하루 10분도",
-      "analyzed": false,
-      "base": {},
-      "audio": {},
-      "visual": {},
-      "target": {},
-      "trust": {},
-      "one_liner": "",
-      "why": ""
+      "analyzed": true,
+      "base": {
+        "hook_type": "중독성 노래+부부 상황극",
+        "first_3s": "배 나온 남편이 시무룩하게 발판 위에 서 있고 소파의 아내가 발로 툭툭 차며 재촉, '돌려라 돌려라 아큐스터 돌려라' 노래",
+        "appeal_angle": "남편 뱃살 관리(집에서 하는 트위스트 플랭크)",
+        "cta": "명시적 구매 유도 없음('뱃살깎기 아큐스터' 브랜드 각인으로 마무리)",
+        "keywords": [
+          "돌려라",
+          "신혼부부",
+          "167개 지압",
+          "트위스트 플랭크",
+          "하루 10분",
+          "뱃살깎기",
+          "복근"
+        ]
+      },
+      "audio": {
+        "opening_line": "돌려라 돌려라 아큐스터 돌려라",
+        "voice_style": "경쾌한 후크송(CM송)",
+        "narration_mode": "노래(가사 자막)"
+      },
+      "visual": {
+        "format": "AI 3D 애니메이션(픽사풍) 원신 숏폼",
+        "mechanism_viz": "원리 그래픽 없음, 발판 위에서 비트는 동작 자체로 사용법을 보여줌",
+        "before_after": "있음(배 나온 남편→같은 자리에서 복근 공개)",
+        "subtitle_style": "상단 고정 제목(빨강·노랑 강조)+하단 가사 자막"
+      },
+      "target": {
+        "gender": "공용",
+        "age": "20-30대",
+        "segment": "배 나온 남편과 그걸 보는 아내(신혼부부)",
+        "appeal_axis": "부부 유머·체형 변화"
+      },
+      "trust": {
+        "evidence": "트위스트 플랭크 구현·167개 지압 언급",
+        "refund": "–",
+        "discount": "–",
+        "compliance": "⚠ '출렁이던 뱃살 전부 없어진다'·'2주 완성 다이어트' 감량 단정, 복근으로 바뀌는 과장된 전후 연출"
+      },
+      "one_liner": "한 장면 안에서 구박→운동→복근 공개까지 표정과 몸이 변해가 짧은데도 이야기가 완결됨. '돌려라'가 사용 동작이자 후렴이라 노래만 남아도 제품이 기억됨.",
+      "why": "사연형 소재가 많은 제품에서 노래와 부부 코미디라 결이 새롭고 길이가 짧아 끝까지 보기 쉬움. 사용법이 화면에 계속 보여 설명이 필요 없는 점도 강점. 환불·할인 같은 구매 명분은 빠져 있어, 마지막에 오퍼 한 줄을 붙인 변형을 시험해볼 만함."
     },
     {
       "key": "tw블프비밀유출Ⅰ_ANP",
@@ -1907,10 +1940,10 @@
       "cvr": 5.73,
       "cpa": 21589,
       "purchases": 502.476358,
-      "real_rev": 15709900,
-      "real_orders": 305,
+      "real_rev": 16661800,
+      "real_orders": 325,
       "real_spend": 10847964.0,
-      "real_roas": 1.45,
+      "real_roas": 1.54,
       "platforms": [
         "google",
         "meta"
@@ -2213,10 +2246,10 @@
       "cvr": 3.44,
       "cpa": 23094,
       "purchases": 63.068784,
-      "real_rev": 2096600,
-      "real_orders": 41,
+      "real_rev": 2726200,
+      "real_orders": 52,
       "real_spend": 1456494.0,
-      "real_roas": 1.44,
+      "real_roas": 1.87,
       "platforms": [
         "google",
         "meta"
@@ -2511,10 +2544,10 @@
       "cvr": 3.21,
       "cpa": 23977,
       "purchases": 126.88403,
-      "real_rev": 3690300,
-      "real_orders": 73,
+      "real_rev": 4386800,
+      "real_orders": 86,
       "real_spend": 3042272.0,
-      "real_roas": 1.21,
+      "real_roas": 1.44,
       "platforms": [
         "google",
         "meta"
@@ -2802,10 +2835,10 @@
       "cvr": 1.55,
       "cpa": 28496,
       "purchases": 53.474342,
-      "real_rev": 952000,
-      "real_orders": 19,
+      "real_rev": 662600,
+      "real_orders": 13,
       "real_spend": 1523795.0,
-      "real_roas": 0.62,
+      "real_roas": 0.43,
       "platforms": [
         "google",
         "meta"
@@ -3094,10 +3127,10 @@
       "cvr": 3.4,
       "cpa": 29310,
       "purchases": 45.213595,
-      "real_rev": 1086600,
-      "real_orders": 21,
+      "real_rev": 989800,
+      "real_orders": 19,
       "real_spend": 1325196.0,
-      "real_roas": 0.82,
+      "real_roas": 0.75,
       "platforms": [
         "google",
         "meta"
@@ -3377,10 +3410,10 @@
       "cvr": 3.34,
       "cpa": 33236,
       "purchases": 47.0,
-      "real_rev": 1655500,
-      "real_orders": 32,
+      "real_rev": 1997800,
+      "real_orders": 39,
       "real_spend": 1562114.0,
-      "real_roas": 1.06,
+      "real_roas": 1.28,
       "platforms": [
         "meta",
         "tiktok"
@@ -3662,10 +3695,10 @@
       "cvr": 1.88,
       "cpa": 39977,
       "purchases": 67.0,
-      "real_rev": 2994700,
-      "real_orders": 52,
+      "real_rev": 2622200,
+      "real_orders": 45,
       "real_spend": 2678489.0,
-      "real_roas": 1.12,
+      "real_roas": 0.98,
       "platforms": [
         "meta"
       ],
