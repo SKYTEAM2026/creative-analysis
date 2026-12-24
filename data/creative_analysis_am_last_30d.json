@@ -2,7 +2,7 @@
   "code": "am",
   "product": "아치핀 맥스",
   "range": "last_30d",
-  "generated": "2026-12-22",
+  "generated": "2026-12-24",
   "criteria": "유의미 지출(제한없음↑, 제품 규모 자동조정) 소재 중 → 🏆상위=지출가중 ROAS(ROAS×√지출) 상위(지출 크고 ROAS 높은 검증된 승자), 📉하위=순수 ROAS 낮은 소재(지출 무관 실패작). 지출 적은 고ROAS는 상·하위 어디에도 안 넣고 '판단 보류'로 제외. '통합'=3매체 합산, '메타/틱톡/구글'=각 매체 독립 선정(그 매체 지출 50만↑). 영상 원본 매칭분만, PPL·이미지 제외.",
   "platforms": [
     "meta",
@@ -29,30 +29,30 @@
     {
       "key": "am맥스업글Ⅵ_T",
       "rank_note": "top",
-      "roas": 1.73,
-      "spend": 9000304.0,
-      "ctr": 1.6,
-      "cvr": 5.24,
-      "cpa": 25789,
-      "purchases": 349.0,
+      "roas": 1.75,
+      "spend": 8714615.0,
+      "ctr": 1.59,
+      "cvr": 5.26,
+      "cpa": 25407,
+      "purchases": 343.0,
       "real_rev": 11540600,
       "real_orders": 263,
-      "real_spend": 9000304.0,
-      "real_roas": 1.28,
+      "real_spend": 8714615.0,
+      "real_roas": 1.32,
       "platforms": [
         "meta"
       ],
       "platform_metrics": {
         "meta": {
-          "spend": 9000304.0,
-          "revenue": 15540359.0,
-          "roas": 1.73,
-          "ctr": 1.6,
-          "cvr": 5.24,
-          "cpa": 25789,
-          "purchases": 349.0,
-          "hook_rate": 21.6,
-          "hold_rate": 31.3,
+          "spend": 8714615.0,
+          "revenue": 15238259.0,
+          "roas": 1.75,
+          "ctr": 1.59,
+          "cvr": 5.26,
+          "cpa": 25407,
+          "purchases": 343.0,
+          "hook_rate": 21.5,
+          "hold_rate": 31.2,
           "play50": null,
           "completion": null,
           "ret_curve": [
@@ -83,116 +83,116 @@
       },
       "demo": {
         "source": "meta",
-        "pur_total": 349,
-        "imp_total": 416586,
+        "pur_total": 343,
+        "imp_total": 409426,
         "buckets": [
           {
             "age": "18-24",
             "gender": "female",
-            "pur": 24,
-            "imp": 44585
+            "pur": 23,
+            "imp": 44670
           },
           {
             "age": "18-24",
             "gender": "male",
-            "pur": 12,
-            "imp": 32372
+            "pur": 13,
+            "imp": 32113
           },
           {
             "age": "18-24",
             "gender": "unknown",
             "pur": 1,
-            "imp": 632
+            "imp": 628
           },
           {
             "age": "25-34",
             "gender": "female",
             "pur": 56,
-            "imp": 75908
+            "imp": 75464
           },
           {
             "age": "25-34",
             "gender": "male",
             "pur": 50,
-            "imp": 58746
+            "imp": 58429
           },
           {
             "age": "25-34",
             "gender": "unknown",
             "pur": 0,
-            "imp": 863
+            "imp": 857
           },
           {
             "age": "35-44",
             "gender": "female",
-            "pur": 53,
-            "imp": 55164
+            "pur": 51,
+            "imp": 53821
           },
           {
             "age": "35-44",
             "gender": "male",
-            "pur": 22,
-            "imp": 40637
+            "pur": 21,
+            "imp": 39857
           },
           {
             "age": "35-44",
             "gender": "unknown",
             "pur": 0,
-            "imp": 651
+            "imp": 629
           },
           {
             "age": "45-54",
             "gender": "female",
-            "pur": 54,
-            "imp": 45976
+            "pur": 50,
+            "imp": 44019
           },
           {
             "age": "45-54",
             "gender": "male",
             "pur": 30,
-            "imp": 28582
+            "imp": 27750
           },
           {
             "age": "45-54",
             "gender": "unknown",
             "pur": 0,
-            "imp": 395
+            "imp": 377
           },
           {
             "age": "55-64",
             "gender": "female",
-            "pur": 30,
-            "imp": 16215
+            "pur": 29,
+            "imp": 15393
           },
           {
             "age": "55-64",
             "gender": "male",
-            "pur": 12,
-            "imp": 10339
+            "pur": 13,
+            "imp": 9999
           },
           {
             "age": "55-64",
             "gender": "unknown",
             "pur": 0,
-            "imp": 116
+            "imp": 113
           },
           {
             "age": "65+",
             "gender": "female",
             "pur": 1,
-            "imp": 2565
+            "imp": 2501
           },
           {
             "age": "65+",
             "gender": "male",
-            "pur": 4,
-            "imp": 2795
+            "pur": 5,
+            "imp": 2762
           },
           {
             "age": "65+",
             "gender": "unknown",
             "pur": 0,
-            "imp": 38
+            "imp": 37
           },
           {
             "age": "Unknown",
@@ -577,30 +577,30 @@
     {
       "key": "am동일인오다리Ⅲ_T",
       "rank_note": "top",
-      "roas": 1.41,
-      "spend": 5994208.0,
-      "ctr": 1.45,
-      "cvr": 4.42,
-      "cpa": 28818,
-      "purchases": 208.0,
+      "roas": 1.4,
+      "spend": 5960567.0,
+      "ctr": 1.44,
+      "cvr": 4.4,
+      "cpa": 29076,
+      "purchases": 205.0,
       "real_rev": 6614300,
       "real_orders": 164,
-      "real_spend": 5994208.0,
-      "real_roas": 1.1,
+      "real_spend": 5960567.0,
+      "real_roas": 1.11,
       "platforms": [
         "meta"
       ],
       "platform_metrics": {
         "meta": {
-          "spend": 5994208.0,
-          "revenue": 8466559.0,
-          "roas": 1.41,
-          "ctr": 1.45,
-          "cvr": 4.42,
-          "cpa": 28818,
-          "purchases": 208.0,
-          "hook_rate": 17.3,
-          "hold_rate": 20.4,
+          "spend": 5960567.0,
+          "revenue": 8334232.0,
+          "roas": 1.4,
+          "ctr": 1.44,
+          "cvr": 4.4,
+          "cpa": 29076,
+          "purchases": 205.0,
+          "hook_rate": 17.2,
+          "hold_rate": 20.3,
           "play50": null,
           "completion": null,
           "ret_curve": [
@@ -616,7 +616,7 @@
             6,
             6,
             5,
-            5,
+            4,
             4,
             4,
             6,
@@ -631,110 +631,110 @@
       },
       "demo": {
         "source": "meta",
-        "pur_total": 208,
-        "imp_total": 324746,
+        "pur_total": 205,
+        "imp_total": 324134,
         "buckets": [
           {
             "age": "18-24",
             "gender": "female",
-            "pur": 25,
-            "imp": 59073
+            "pur": 28,
+            "imp": 60089
           },
           {
             "age": "18-24",
             "gender": "male",
             "pur": 6,
-            "imp": 15357
+            "imp": 15623
           },
           {
             "age": "18-24",
             "gender": "unknown",
             "pur": 0,
-            "imp": 456
+            "imp": 473
           },
           {
             "age": "25-34",
             "gender": "female",
-            "pur": 52,
-            "imp": 111108
+            "pur": 49,
+            "imp": 110391
           },
           {
             "age": "25-34",
             "gender": "male",
-            "pur": 15,
-            "imp": 33410
+            "pur": 14,
+            "imp": 33224
           },
           {
             "age": "25-34",
             "gender": "unknown",
             "pur": 0,
-            "imp": 506
+            "imp": 515
           },
           {
             "age": "35-44",
             "gender": "female",
-            "pur": 45,
-            "imp": 38099
+            "pur": 47,
+            "imp": 37961
           },
           {
             "age": "35-44",
             "gender": "male",
+            "pur": 14,
+            "imp": 16979
+          },
+          {
+            "age": "35-44",
+            "gender": "unknown",
+            "pur": 0,
+            "imp": 198
+          },
+          {
+            "age": "45-54",
+            "gender": "female",
             "pur": 17,
-            "imp": 17131
-          },
-          {
-            "age": "35-44",
-            "gender": "unknown",
-            "pur": 0,
-            "imp": 210
-          },
-          {
-            "age": "45-54",
-            "gender": "female",
-            "pur": 16,
-            "imp": 19251
+            "imp": 18996
           },
           {
             "age": "45-54",
             "gender": "male",
-            "pur": 10,
-            "imp": 11390
+            "pur": 11,
+            "imp": 11299
           },
           {
             "age": "45-54",
             "gender": "unknown",
             "pur": 0,
-            "imp": 170
+            "imp": 165
           },
           {
             "age": "55-64",
             "gender": "female",
-            "pur": 9,
-            "imp": 8634
+            "pur": 7,
+            "imp": 8425
           },
           {
             "age": "55-64",
             "gender": "male",
-            "pur": 9,
-            "imp": 6051
+            "pur": 8,
+            "imp": 5931
           },
           {
             "age": "55-64",
             "gender": "unknown",
             "pur": 0,
-            "imp": 57
+            "imp": 56
           },
           {
             "age": "65+",
             "gender": "female",
             "pur": 1,
-            "imp": 2014
+            "imp": 2001
           },
           {
             "age": "65+",
             "gender": "male",
             "pur": 3,
-            "imp": 1794
+            "imp": 1773
           },
           {
             "age": "65+",
@@ -1122,54 +1122,327 @@
       "why": "귀여운 캐릭터·징글은 시선은 끌지만 문제(통증·체형) 제시 없이 오퍼만 반복해 구매 이유가 약하다."
     },
     {
-      "key": "am직접실험Ⅰ_T",
-      "rank_note": "bottom",
-      "roas": 0.07,
-      "spend": 4145904.0,
-      "ctr": 3.94,
-      "cvr": 0.02,
-      "cpa": 690984,
-      "purchases": 6.0,
+      "key": "am엉덩이조여Ⅰ_T",
+      "rank_note": "top",
+      "roas": 0.14,
+      "spend": 246638.0,
+      "ctr": 4.34,
+      "cvr": 0.06,
+      "cpa": 246638,
+      "purchases": 1.0,
       "real_rev": 0,
       "real_orders": 0,
-      "real_spend": 4145904.0,
+      "real_spend": 246638.0,
       "real_roas": 0.0,
       "platforms": [
         "meta"
       ],
       "platform_metrics": {
         "meta": {
-          "spend": 4145904.0,
-          "revenue": 277400.0,
-          "roas": 0.07,
-          "ctr": 3.94,
-          "cvr": 0.02,
-          "cpa": 690984,
-          "purchases": 6.0,
-          "hook_rate": 64.2,
-          "hold_rate": 55.4,
+          "spend": 246638.0,
+          "revenue": 34900.0,
+          "roas": 0.14,
+          "ctr": 4.34,
+          "cvr": 0.06,
+          "cpa": 246638,
+          "purchases": 1.0,
+          "hook_rate": 51.4,
+          "hold_rate": 44.1,
           "play50": null,
           "completion": null,
           "ret_curve": [
             100,
-            87,
+            81,
+            60,
+            53,
+            47,
+            41,
+            36,
+            33,
+            32,
+            31,
+            30,
+            28,
+            27,
+            26,
+            25,
+            25,
+            20,
+            18,
+            17,
+            4,
+            0,
+            0
+          ]
+        }
+      },
+      "demo": {
+        "source": "meta",
+        "pur_total": 1,
+        "imp_total": 41500,
+        "buckets": [
+          {
+            "age": "18-24",
+            "gender": "female",
+            "pur": 0,
+            "imp": 3550
+          },
+          {
+            "age": "18-24",
+            "gender": "male",
+            "pur": 1,
+            "imp": 8376
+          },
+          {
+            "age": "18-24",
+            "gender": "unknown",
+            "pur": 0,
+            "imp": 177
+          },
+          {
+            "age": "25-34",
+            "gender": "female",
+            "pur": 0,
+            "imp": 3300
+          },
+          {
+            "age": "25-34",
+            "gender": "male",
+            "pur": 0,
+            "imp": 10139
+          },
+          {
+            "age": "25-34",
+            "gender": "unknown",
+            "pur": 0,
+            "imp": 165
+          },
+          {
+            "age": "35-44",
+            "gender": "female",
+            "pur": 0,
+            "imp": 1870
+          },
+          {
+            "age": "35-44",
+            "gender": "male",
+            "pur": 0,
+            "imp": 4250
+          },
+          {
+            "age": "35-44",
+            "gender": "unknown",
+            "pur": 0,
+            "imp": 63
+          },
+          {
+            "age": "45-54",
+            "gender": "female",
+            "pur": 0,
+            "imp": 1635
+          },
+          {
+            "age": "45-54",
+            "gender": "male",
+            "pur": 0,
+            "imp": 2270
+          },
+          {
+            "age": "45-54",
+            "gender": "unknown",
+            "pur": 0,
+            "imp": 34
+          },
+          {
+            "age": "55-64",
+            "gender": "female",
+            "pur": 0,
+            "imp": 1732
+          },
+          {
+            "age": "55-64",
+            "gender": "male",
+            "pur": 0,
+            "imp": 1823
+          },
+          {
+            "age": "55-64",
+            "gender": "unknown",
+            "pur": 0,
+            "imp": 26
+          },
+          {
+            "age": "65+",
+            "gender": "female",
+            "pur": 0,
+            "imp": 816
+          },
+          {
+            "age": "65+",
+            "gender": "male",
+            "pur": 0,
+            "imp": 1258
+          },
+          {
+            "age": "65+",
+            "gender": "unknown",
+            "pur": 0,
+            "imp": 15
+          },
+          {
+            "age": "Unknown",
+            "gender": "male",
+            "pur": 0,
+            "imp": 1
+          }
+        ]
+      },
+      "duration": 49.3,
+      "frames": [
+        "f00_0.1s.jpg",
+        "f01_0.3s.jpg",
+        "f02_1.0s.jpg",
+        "f03_2.0s.jpg",
+        "f04_2.3s.jpg",
+        "f05_3.0s.jpg",
+        "f06_4.7s.jpg",
+        "f07_7.0s.jpg",
+        "f08_9.4s.jpg",
+        "f09_11.7s.jpg",
+        "f10_14.1s.jpg",
+        "f11_16.4s.jpg",
+        "f12_18.8s.jpg",
+        "f13_21.1s.jpg",
+        "f14_23.5s.jpg",
+        "f15_25.8s.jpg",
+        "f16_28.2s.jpg",
+        "f17_30.5s.jpg",
+        "f18_32.9s.jpg",
+        "f19_35.2s.jpg",
+        "f20_37.6s.jpg",
+        "f21_39.9s.jpg",
+        "f22_42.3s.jpg",
+        "f23_44.6s.jpg",
+        "f24_47.0s.jpg",
+        "f25_49.2s.jpg"
+      ],
+      "frame_times": [
+        0.1,
+        0.3,
+        1.0,
+        2.0,
+        2.3,
+        3.0,
+        4.7,
+        7.0,
+        9.4,
+        11.7,
+        14.1,
+        16.4,
+        18.8,
+        21.1,
+        23.5,
+        25.8,
+        28.2,
+        30.5,
+        32.9,
+        35.2,
+        37.6,
+        39.9,
+        42.3,
+        44.6,
+        47.0,
+        49.2
+      ],
+      "transcript": "이 깔창 끼고 걸으면 한 걸음마다 엉덩이 근육이 다섯 번씩 조여지는데 골반 여신이 안 되겠냐고 못 믿겠으면 한번 신발에 넣고 끼고 다녀봐 걷자마자 종아리에 쏠리던 힘이 엉덩이로 올라가는 게 바로 느껴지는데 10분만 걸어도 스쿼트 수백 번 한 거랑 같은 자극이 골반이랑 엉덩이에 쫙 느껴질 거임 이게 뭐냐면 4-axis 정렬 시스템이라고 발아치, 발목, 무릎, 골반 4단계로 자동 정렬되는 건데 알고 보니 덴마크 체조 국가대표들이 체형 세울 때 20년 넘게 쓰던 방법이라더라 대한민국 1위 체형 관리 깔창이라 누적 판매량 100만 개나 돌파해서 특허까지 받아 업그레이드 돼서 나온 거라는데 초딩 골반으로 평생 살았던 내가 골반 여신 소리 듣게 됐다니까 한 가지 아쉬운 건 꼭 내가 사면 할인하는 거임 지금 최대 53% 할인해서 하나에 2만 원대로 구할 수 있다니까 나처럼 손해보지 말고 골반 여신 되고 싶으면 지금 구해서 이득 봐 심지어 2주 안에 효과 없으면 100% 환불도 된대",
+      "analyzed": true,
+      "base": {
+        "hook_type": "골반여신 자극형",
+        "first_3s": "'이 깔창 끼고 걸으면 한 걸음마다 엉덩이 근육 다섯 번 조여진다'",
+        "appeal_angle": "엉덩이·골반 체형",
+        "cta": "못 믿겠으면 끼고 다녀봐",
+        "keywords": [
+          "엉덩이 조임",
+          "4-axis",
+          "덴마크 국대",
+          "100만 개"
+        ]
+      },
+      "audio": {
+        "opening_line": "이 깔창 끼고 걸으면 한 걸음마다 엉덩이 근육이 다섯 번씩 조여지는데",
+        "voice_style": "도발 반말체",
+        "narration_mode": "1인칭 권유"
+      },
+      "visual": {
+        "format": "실사",
+        "mechanism_viz": "4-axis 정렬(발·발목·무릎·골반)",
+        "before_after": "골반·엉덩이 자극",
+        "subtitle_style": "자막"
+      },
+      "target": {
+        "gender": "여성",
+        "age": "20·30대",
+        "segment": "골반·엉덩이 체형",
+        "appeal_axis": "기능(체형·힙업)"
+      },
+      "trust": {
+        "evidence": "4-axis·덴마크 국대·특허·100만 개",
+        "refund": "–",
+        "discount": "–",
+        "compliance": "양호"
+      },
+      "one_liner": "'한 걸음마다 엉덩이가 조여진다'는 즉각 자극 훅 + 덴마크 국대·특허 권위.",
+      "why": "즉각 자극 훅 + 권위."
+    },
+    {
+      "key": "am직접실험Ⅰ_T",
+      "rank_note": "bottom",
+      "roas": 0.04,
+      "spend": 4116930.0,
+      "ctr": 3.9,
+      "cvr": 0.01,
+      "cpa": 1029232,
+      "purchases": 4.0,
+      "real_rev": 0,
+      "real_orders": 0,
+      "real_spend": 4116930.0,
+      "real_roas": 0.0,
+      "platforms": [
+        "meta"
+      ],
+      "platform_metrics": {
+        "meta": {
+          "spend": 4116930.0,
+          "revenue": 180600.0,
+          "roas": 0.04,
+          "ctr": 3.9,
+          "cvr": 0.01,
+          "cpa": 1029232,
+          "purchases": 4.0,
+          "hook_rate": 64.5,
+          "hold_rate": 54.2,
+          "play50": null,
+          "completion": null,
+          "ret_curve": [
+            100,
+            86,
             74,
             69,
             64,
             61,
-            55,
-            51,
-            49,
+            54,
+            50,
+            48,
             47,
             46,
-            45,
             44,
             43,
             43,
-            43,
-            32,
-            29,
+            42,
+            42,
+            31,
             27,
+            25,
             0,
             0,
             0
@@ -1178,116 +1451,116 @@
       },
       "demo": {
         "source": "meta",
-        "pur_total": 6,
-        "imp_total": 846039,
+        "pur_total": 4,
+        "imp_total": 860924,
         "buckets": [
           {
             "age": "18-24",
             "gender": "female",
             "pur": 1,
-            "imp": 63396
+            "imp": 66656
           },
           {
             "age": "18-24",
             "gender": "male",
             "pur": 1,
-            "imp": 59587
+            "imp": 61334
           },
           {
             "age": "18-24",
             "gender": "unknown",
             "pur": 0,
-            "imp": 2109
+            "imp": 2207
           },
           {
             "age": "25-34",
             "gender": "female",
             "pur": 2,
-            "imp": 97021
+            "imp": 100972
           },
           {
             "age": "25-34",
             "gender": "male",
             "pur": 0,
-            "imp": 98230
+            "imp": 100809
           },
           {
             "age": "25-34",
             "gender": "unknown",
             "pur": 0,
-            "imp": 2323
+            "imp": 2512
           },
           {
             "age": "35-44",
             "gender": "female",
-            "pur": 1,
-            "imp": 65359
+            "pur": 0,
+            "imp": 66730
           },
           {
             "age": "35-44",
             "gender": "male",
-            "pur": 1,
-            "imp": 68360
+            "pur": 0,
+            "imp": 68739
           },
           {
             "age": "35-44",
             "gender": "unknown",
             "pur": 0,
-            "imp": 1022
+            "imp": 1094
           },
           {
             "age": "45-54",
             "gender": "female",
             "pur": 0,
-            "imp": 55738
+            "imp": 55369
           },
           {
             "age": "45-54",
             "gender": "male",
             "pur": 0,
-            "imp": 84651
+            "imp": 85030
           },
           {
             "age": "45-54",
             "gender": "unknown",
             "pur": 0,
-            "imp": 831
+            "imp": 874
           },
           {
             "age": "55-64",
             "gender": "female",
             "pur": 0,
-            "imp": 72538
+            "imp": 72043
           },
           {
             "age": "55-64",
             "gender": "male",
             "pur": 0,
-            "imp": 90922
+            "imp": 91317
           },
           {
             "age": "55-64",
             "gender": "unknown",
             "pur": 0,
-            "imp": 659
+            "imp": 705
           },
           {
             "age": "65+",
             "gender": "female",
             "pur": 0,
-            "imp": 39888
+            "imp": 40162
           },
           {
             "age": "65+",
             "gender": "male",
             "pur": 0,
-            "imp": 43051
+            "imp": 43983
           },
           {
             "age": "65+",
             "gender": "unknown",
             "pur": 0,
-            "imp": 347
+            "imp": 381
           },
           {
             "age": "Unknown",
@@ -1663,6 +1936,243 @@
       },
       "one_liner": "직원이 기존가→특가 손팻말을 넘기며 할인율을 고백하는 사내 유출형 블프 소재. 오퍼 배너를 끝까지 고정.",
       "why": "가격 앵커는 강하지만 제품 효익(골반·다리라인) 비주얼 증거가 약하고 손팻말 포맷이 흔하다."
+    },
+    {
+      "key": "am하나씩은Ⅱ_T",
+      "rank_note": "top",
+      "roas": 0.0,
+      "spend": 21251.0,
+      "ctr": 3.12,
+      "cvr": 0.0,
+      "cpa": null,
+      "purchases": 0.0,
+      "real_rev": 0,
+      "real_orders": 0,
+      "real_spend": 21251.0,
+      "real_roas": 0.0,
+      "platforms": [
+        "meta"
+      ],
+      "platform_metrics": {
+        "meta": {
+          "spend": 21251.0,
+          "revenue": 0.0,
+          "roas": 0.0,
+          "ctr": 3.12,
+          "cvr": 0.0,
+          "cpa": null,
+          "purchases": 0.0,
+          "hook_rate": 56.1,
+          "hold_rate": 13.8,
+          "play50": null,
+          "completion": null,
+          "ret_curve": [
+            100,
+            82,
+            69,
+            63,
+            54,
+            50,
+            34,
+            28,
+            23,
+            21,
+            19,
+            13,
+            12,
+            11,
+            10,
+            9,
+            7,
+            6,
+            5,
+            3,
+            2,
+            2
+          ]
+        }
+      },
+      "demo": {
+        "source": "meta",
+        "pur_total": 0,
+        "imp_total": 4490,
+        "buckets": [
+          {
+            "age": "18-24",
+            "gender": "female",
+            "pur": 0,
+            "imp": 525
+          },
+          {
+            "age": "18-24",
+            "gender": "male",
+            "pur": 0,
+            "imp": 426
+          },
+          {
+            "age": "18-24",
+            "gender": "unknown",
+            "pur": 0,
+            "imp": 37
+          },
+          {
+            "age": "25-34",
+            "gender": "female",
+            "pur": 0,
+            "imp": 555
+          },
+          {
+            "age": "25-34",
+            "gender": "male",
+            "pur": 0,
+            "imp": 623
+          },
+          {
+            "age": "25-34",
+            "gender": "unknown",
+            "pur": 0,
+            "imp": 63
+          },
+          {
+            "age": "35-44",
+            "gender": "female",
+            "pur": 0,
+            "imp": 320
+          },
+          {
+            "age": "35-44",
+            "gender": "male",
+            "pur": 0,
+            "imp": 365
+          },
+          {
+            "age": "35-44",
+            "gender": "unknown",
+            "pur": 0,
+            "imp": 22
+          },
+          {
+            "age": "45-54",
+            "gender": "female",
+            "pur": 0,
+            "imp": 255
+          },
+          {
+            "age": "45-54",
+            "gender": "male",
+            "pur": 0,
+            "imp": 278
+          },
+          {
+            "age": "45-54",
+            "gender": "unknown",
+            "pur": 0,
+            "imp": 21
+          },
+          {
+            "age": "55-64",
+            "gender": "female",
+            "pur": 0,
+            "imp": 310
+          },
+          {
+            "age": "55-64",
+            "gender": "male",
+            "pur": 0,
+            "imp": 328
+          },
+          {
+            "age": "55-64",
+            "gender": "unknown",
+            "pur": 0,
+            "imp": 1
+          },
+          {
+            "age": "65+",
+            "gender": "female",
+            "pur": 0,
+            "imp": 154
+          },
+          {
+            "age": "65+",
+            "gender": "male",
+            "pur": 0,
+            "imp": 206
+          },
+          {
+            "age": "65+",
+            "gender": "unknown",
+            "pur": 0,
+            "imp": 1
+          }
+        ]
+      },
+      "duration": 61.7,
+      "frames": [
+        "f00_0.1s.jpg",
+        "f01_0.3s.jpg",
+        "f02_1.0s.jpg",
+        "f03_2.0s.jpg",
+        "f04_2.9s.jpg",
+        "f05_3.0s.jpg",
+        "f06_5.9s.jpg",
+        "f07_8.8s.jpg",
+        "f08_11.7s.jpg",
+        "f09_14.7s.jpg",
+        "f10_17.6s.jpg",
+        "f11_20.6s.jpg",
+        "f12_23.5s.jpg",
+        "f13_26.4s.jpg",
+        "f14_29.4s.jpg",
+        "f15_32.3s.jpg",
+        "f16_35.2s.jpg",
+        "f17_38.2s.jpg",
+        "f18_41.1s.jpg",
+        "f19_44.0s.jpg",
+        "f20_47.0s.jpg",
+        "f21_49.9s.jpg",
+        "f22_52.9s.jpg",
+        "f23_55.8s.jpg",
+        "f24_58.7s.jpg",
+        "f25_61.6s.jpg"
+      ],
+      "frame_times": [
+        0.1,
+        0.3,
+        1.0,
+        2.0,
+        2.9,
+        3.0,
+        5.9,
+        8.8,
+        11.7,
+        14.7,
+        17.6,
+        20.6,
+        23.5,
+        26.4,
+        29.4,
+        32.3,
+        35.2,
+        38.2,
+        41.1,
+        44.0,
+        47.0,
+        49.9,
+        52.9,
+        55.8,
+        58.7,
+        61.6
+      ],
+      "transcript": "연예인들 혹은 방송하시는 분들이라면 꼭 하나씩은 신고 계신 것 같아요 저도 하루에 10분씩은 꼭 신고 걷거든요 바로 특허받아 업그레이드 된 아츠픽 맥스 깔창입니다 내가 죽을 때까지 체형 관리하는 제품으로 딱 하나만 쓸 수 있다면 저는 아츠픽 맥스 쓸 거예요 가격대가 3만 원대 밖에 안 하는데 효과는 30만 원짜리 맞춤 깔창보다 더 확실하고 오래 가더라고요 처음 신었을 때는 난생 처음 느껴보는 생소한 자극 때문에 이거 괜찮나? 싶었는데 그게 킥이었던 거예요 그냥 신발에 넣었을 뿐인데 뭔가 다르게 서 있는 느낌이 드는데 기계 4단계 정렬 시스템으로 아츠를 정확한 각도로 세워서 발의 균형을 회복시키니까 발목, 무릎, 골반까지 펴지면서 걸을 때마다 내전근과 대둔근을 강제로 활성화시키는 거예요 확실하게 체형 고정이 될 수 밖에 없는 구조인 거죠 두 마리로 쏠리던 힘이 분산되면서 일단 다리 라인이 살아나면 내가 어느 부분을 더 집중적으로 고정해야 하는지 드러나요 그때 걸음걸이를 더 의식하면서 걷기만 하면 여자라면 누구나 꿈꾸는 이런 황금 골반을 가질 수 밖에 없는 거죠 그래서 저는 이 아츠픽 맥스가 바르고 예쁜 골반, 다리 라인 교정까지 두 마리 토끼를 다 잡을 수 있는 혁신적인 방법이 아닐까 싶습니다",
+      "analyzed": false,
+      "base": {},
+      "audio": {},
+      "visual": {},
+      "target": {},
+      "trust": {},
+      "one_liner": "",
+      "why": ""
     }
   ]
 }
