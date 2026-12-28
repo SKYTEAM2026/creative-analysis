@@ -2,7 +2,7 @@
   "code": "tw",
   "product": "아큐스터",
   "range": "last_7d",
-  "generated": "2026-12-24",
+  "generated": "2026-12-28",
   "criteria": "유의미 지출(500,000원↑, 제품 규모 자동조정) 소재 중 → 🏆상위=지출가중 ROAS(ROAS×√지출) 상위(지출 크고 ROAS 높은 검증된 승자), 📉하위=순수 ROAS 낮은 소재(지출 무관 실패작). 지출 적은 고ROAS는 상·하위 어디에도 안 넣고 '판단 보류'로 제외. '통합'=3매체 합산, '메타/틱톡/구글'=각 매체 독립 선정(그 매체 지출 50만↑). 영상 원본 매칭분만, PPL·이미지 제외.",
   "platforms": [
     "meta",
@@ -27,38 +27,38 @@
     {
       "key": "tw블프유통마진Ⅰ_T",
       "rank_note": "top",
-      "roas": 3.87,
-      "spend": 985400.0,
-      "ctr": 1.41,
-      "cvr": 5.86,
-      "cpa": 13521,
-      "purchases": 72.881311,
-      "real_rev": 1956500,
-      "real_orders": 38,
-      "real_spend": 985400.0,
-      "real_roas": 1.99,
+      "roas": 4.25,
+      "spend": 1257935.0,
+      "ctr": 1.32,
+      "cvr": 6.12,
+      "cpa": 11816,
+      "purchases": 106.458547,
+      "real_rev": 2064300,
+      "real_orders": 41,
+      "real_spend": 1257935.0,
+      "real_roas": 1.64,
       "platforms": [
         "google"
       ],
       "platform_metrics": {
         "google": {
-          "spend": 985400.0,
-          "revenue": 3817054.0,
-          "roas": 3.87,
-          "ctr": 1.41,
-          "cvr": 5.86,
-          "cpa": 13521,
-          "purchases": 72.881311,
+          "spend": 1257935.0,
+          "revenue": 5348082.0,
+          "roas": 4.25,
+          "ctr": 1.32,
+          "cvr": 6.12,
+          "cpa": 11816,
+          "purchases": 106.458547,
           "hook_rate": null,
           "hold_rate": null,
-          "play50": 14.9,
-          "completion": 11.3,
+          "play50": 16.6,
+          "completion": 13.2,
           "ret_curve": [
             100.0,
-            18.6,
-            14.9,
-            12.7,
-            11.3
+            20.4,
+            16.6,
+            14.6,
+            13.2
           ]
         }
       },
@@ -163,40 +163,286 @@
       "why": "가격 하락을 단계 그래프로 보여줘 할인 체감이 크고, 직원 출연이 진정성처럼 읽힘. 다만 쾌변·지방연소 표현은 과장 리스크."
     },
     {
+      "key": "tw민지쌤PPL_T",
+      "rank_note": "top",
+      "roas": 4.1,
+      "spend": 606591.0,
+      "ctr": 3.91,
+      "cvr": 7.68,
+      "cpa": 12379,
+      "purchases": 49.0,
+      "real_rev": 2145400,
+      "real_orders": 41,
+      "real_spend": 606591.0,
+      "real_roas": 3.54,
+      "platforms": [
+        "meta",
+        "tiktok"
+      ],
+      "platform_metrics": {
+        "tiktok": {
+          "spend": 354.0,
+          "revenue": 0.0,
+          "roas": 0.0,
+          "ctr": 0.0,
+          "cvr": null,
+          "cpa": null,
+          "purchases": 0.0,
+          "hook_rate": null,
+          "hold_rate": null,
+          "play50": null,
+          "completion": null,
+          "ret_curve": null
+        },
+        "meta": {
+          "spend": 606237.0,
+          "revenue": 2484700.0,
+          "roas": 4.1,
+          "ctr": 3.92,
+          "cvr": 7.68,
+          "cpa": 12372,
+          "purchases": 49.0,
+          "hook_rate": 32.7,
+          "hold_rate": 34.8,
+          "play50": null,
+          "completion": null,
+          "ret_curve": [
+            100,
+            87,
+            47,
+            34,
+            28,
+            25,
+            22,
+            20,
+            19,
+            18,
+            16,
+            15,
+            14,
+            14,
+            13,
+            12,
+            11,
+            9,
+            7,
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "demo": {
+        "source": "meta",
+        "pur_total": 49,
+        "imp_total": 16288,
+        "buckets": [
+          {
+            "age": "18-24",
+            "gender": "female",
+            "pur": 0,
+            "imp": 225
+          },
+          {
+            "age": "18-24",
+            "gender": "male",
+            "pur": 2,
+            "imp": 35
+          },
+          {
+            "age": "18-24",
+            "gender": "unknown",
+            "pur": 0,
+            "imp": 2
+          },
+          {
+            "age": "25-34",
+            "gender": "female",
+            "pur": 2,
+            "imp": 1702
+          },
+          {
+            "age": "25-34",
+            "gender": "male",
+            "pur": 1,
+            "imp": 352
+          },
+          {
+            "age": "25-34",
+            "gender": "unknown",
+            "pur": 0,
+            "imp": 10
+          },
+          {
+            "age": "35-44",
+            "gender": "female",
+            "pur": 16,
+            "imp": 5404
+          },
+          {
+            "age": "35-44",
+            "gender": "male",
+            "pur": 3,
+            "imp": 1623
+          },
+          {
+            "age": "35-44",
+            "gender": "unknown",
+            "pur": 0,
+            "imp": 33
+          },
+          {
+            "age": "45-54",
+            "gender": "female",
+            "pur": 18,
+            "imp": 4072
+          },
+          {
+            "age": "45-54",
+            "gender": "male",
+            "pur": 4,
+            "imp": 1448
+          },
+          {
+            "age": "45-54",
+            "gender": "unknown",
+            "pur": 0,
+            "imp": 20
+          },
+          {
+            "age": "55-64",
+            "gender": "female",
+            "pur": 1,
+            "imp": 891
+          },
+          {
+            "age": "55-64",
+            "gender": "male",
+            "pur": 1,
+            "imp": 395
+          },
+          {
+            "age": "55-64",
+            "gender": "unknown",
+            "pur": 0,
+            "imp": 4
+          },
+          {
+            "age": "65+",
+            "gender": "female",
+            "pur": 0,
+            "imp": 40
+          },
+          {
+            "age": "65+",
+            "gender": "male",
+            "pur": 1,
+            "imp": 32
+          }
+        ]
+      },
+      "duration": 33.6,
+      "frames": [
+        "f00_0.1s.jpg",
+        "f01_0.3s.jpg",
+        "f02_1.0s.jpg",
+        "f03_1.6s.jpg",
+        "f04_2.0s.jpg",
+        "f05_3.0s.jpg",
+        "f06_3.2s.jpg",
+        "f07_4.8s.jpg",
+        "f08_6.4s.jpg",
+        "f09_8.0s.jpg",
+        "f10_9.6s.jpg",
+        "f11_11.2s.jpg",
+        "f12_12.8s.jpg",
+        "f13_14.4s.jpg",
+        "f14_16.0s.jpg",
+        "f15_17.6s.jpg",
+        "f16_19.2s.jpg",
+        "f17_20.8s.jpg",
+        "f18_22.4s.jpg",
+        "f19_24.0s.jpg",
+        "f20_25.6s.jpg",
+        "f21_27.2s.jpg",
+        "f22_28.8s.jpg",
+        "f23_30.4s.jpg",
+        "f24_32.0s.jpg",
+        "f25_33.5s.jpg"
+      ],
+      "frame_times": [
+        0.1,
+        0.3,
+        1.0,
+        1.6,
+        2.0,
+        3.0,
+        3.2,
+        4.8,
+        6.4,
+        8.0,
+        9.6,
+        11.2,
+        12.8,
+        14.4,
+        16.0,
+        17.6,
+        19.2,
+        20.8,
+        22.4,
+        24.0,
+        25.6,
+        27.2,
+        28.8,
+        30.4,
+        32.0,
+        33.5
+      ],
+      "transcript": "하체 순환의 진심인 제가 요즘엔 이걸로 관리해요. 출산 후 25kg을 감량하고 여전히 복귀랑 라인 관리는 진심이거든요. 매일 육아에 집안일 틈틈이 운동도 챙기다 보니 육퇴하면 다리가 유동 웃겄더라고요. 그래서 요즘에는 아쿠스타 루틴을 시작했어요. 와 이 안에 167개의 지압볼이 빈틈없이 박혀 있어서 처음엔 악 소리가 절로 나더라고요. 그래도 발바닥을 골고루 자극해주니까 막혀점피가 확 통하더라고요. 가볍게 호흡도 해주고 좌우로 트위스트만 해도 출산 후 늘어진 코어와 옆구리 라인까지 관리할 수 있어요. 간단한 하체 운동도 할 수 있어서 더 좋더라고요. 매일 다리가 붓고 하체 순환이 고민이라면 아쿠스타 추천드려요. 지금 최대 49% 할인에 불만족 시 100% 환불 부장 혜택까지 있으니 놓치지 마세요.",
+      "analyzed": false,
+      "base": {},
+      "audio": {},
+      "visual": {},
+      "target": {},
+      "trust": {},
+      "one_liner": "",
+      "why": ""
+    },
+    {
       "key": "tw블프인터뷰Ⅰ_ANP",
       "rank_note": "top",
-      "roas": 3.04,
-      "spend": 977690.0,
-      "ctr": 2.06,
-      "cvr": 3.93,
-      "cpa": 17251,
-      "purchases": 56.673835,
-      "real_rev": 1359900,
-      "real_orders": 27,
-      "real_spend": 977690.0,
-      "real_roas": 1.39,
+      "roas": 4.07,
+      "spend": 1056658.0,
+      "ctr": 1.82,
+      "cvr": 4.97,
+      "cpa": 13243,
+      "purchases": 79.791346,
+      "real_rev": 2108200,
+      "real_orders": 42,
+      "real_spend": 1056658.0,
+      "real_roas": 2.0,
       "platforms": [
         "google"
       ],
       "platform_metrics": {
         "google": {
-          "spend": 977690.0,
-          "revenue": 2972238.0,
-          "roas": 3.04,
-          "ctr": 2.06,
-          "cvr": 3.93,
-          "cpa": 17251,
-          "purchases": 56.673835,
+          "spend": 1056658.0,
+          "revenue": 4305881.0,
+          "roas": 4.07,
+          "ctr": 1.82,
+          "cvr": 4.97,
+          "cpa": 13243,
+          "purchases": 79.791346,
           "hook_rate": null,
           "hold_rate": null,
-          "play50": 9.6,
-          "completion": 7.0,
+          "play50": 11.4,
+          "completion": 8.6,
           "ret_curve": [
             100.0,
-            13.7,
-            9.6,
-            8.2,
-            7.0
+            15.6,
+            11.4,
+            9.9,
+            8.7
           ]
         }
       },
@@ -301,18 +547,306 @@
       "why": "질문형 헤드라인이 시청자의 궁금증을 대신 물어 이탈이 적고, 마지막에 실제 특가 가격표까지 보여줘 전환이 쉬움."
     },
     {
+      "key": "tw블프비밀유출Ⅰ_ANP",
+      "rank_note": "top",
+      "roas": 2.88,
+      "spend": 3073587.0,
+      "ctr": 1.75,
+      "cvr": 7.28,
+      "cpa": 18395,
+      "purchases": 167.090619,
+      "real_rev": 5271000,
+      "real_orders": 105,
+      "real_spend": 3073587.0,
+      "real_roas": 1.71,
+      "platforms": [
+        "google",
+        "meta"
+      ],
+      "platform_metrics": {
+        "google": {
+          "spend": 559912.0,
+          "revenue": 2619787.0,
+          "roas": 4.68,
+          "ctr": 0.98,
+          "cvr": 7.77,
+          "cpa": 11178,
+          "purchases": 50.090619,
+          "hook_rate": null,
+          "hold_rate": null,
+          "play50": 24.0,
+          "completion": 19.7,
+          "ret_curve": [
+            100.0,
+            30.6,
+            24.0,
+            21.4,
+            19.7
+          ]
+        },
+        "meta": {
+          "spend": 2513675.0,
+          "revenue": 6226800.0,
+          "roas": 2.48,
+          "ctr": 2.52,
+          "cvr": 7.1,
+          "cpa": 21484,
+          "purchases": 117.0,
+          "hook_rate": 30.7,
+          "hold_rate": 40.9,
+          "play50": null,
+          "completion": null,
+          "ret_curve": [
+            100,
+            63,
+            38,
+            31,
+            26,
+            23,
+            21,
+            19,
+            17,
+            16,
+            16,
+            15,
+            14,
+            14,
+            14,
+            17,
+            9,
+            7,
+            9,
+            3,
+            0,
+            0
+          ]
+        }
+      },
+      "demo": {
+        "source": "meta",
+        "pur_total": 117,
+        "imp_total": 65360,
+        "buckets": [
+          {
+            "age": "18-24",
+            "gender": "female",
+            "pur": 2,
+            "imp": 2920
+          },
+          {
+            "age": "18-24",
+            "gender": "male",
+            "pur": 1,
+            "imp": 1546
+          },
+          {
+            "age": "18-24",
+            "gender": "unknown",
+            "pur": 0,
+            "imp": 21
+          },
+          {
+            "age": "25-34",
+            "gender": "female",
+            "pur": 11,
+            "imp": 8286
+          },
+          {
+            "age": "25-34",
+            "gender": "male",
+            "pur": 6,
+            "imp": 3621
+          },
+          {
+            "age": "25-34",
+            "gender": "unknown",
+            "pur": 0,
+            "imp": 35
+          },
+          {
+            "age": "35-44",
+            "gender": "female",
+            "pur": 29,
+            "imp": 14330
+          },
+          {
+            "age": "35-44",
+            "gender": "male",
+            "pur": 11,
+            "imp": 7298
+          },
+          {
+            "age": "35-44",
+            "gender": "unknown",
+            "pur": 0,
+            "imp": 72
+          },
+          {
+            "age": "45-54",
+            "gender": "female",
+            "pur": 24,
+            "imp": 12665
+          },
+          {
+            "age": "45-54",
+            "gender": "male",
+            "pur": 15,
+            "imp": 6465
+          },
+          {
+            "age": "45-54",
+            "gender": "unknown",
+            "pur": 0,
+            "imp": 79
+          },
+          {
+            "age": "55-64",
+            "gender": "female",
+            "pur": 10,
+            "imp": 4694
+          },
+          {
+            "age": "55-64",
+            "gender": "male",
+            "pur": 5,
+            "imp": 2219
+          },
+          {
+            "age": "55-64",
+            "gender": "unknown",
+            "pur": 1,
+            "imp": 23
+          },
+          {
+            "age": "65+",
+            "gender": "female",
+            "pur": 1,
+            "imp": 612
+          },
+          {
+            "age": "65+",
+            "gender": "male",
+            "pur": 0,
+            "imp": 474
+          },
+          {
+            "age": "Unknown",
+            "gender": "unknown",
+            "pur": 1,
+            "imp": 0
+          }
+        ]
+      },
+      "duration": 41.2,
+      "frames": [
+        "f00_0.1s.jpg",
+        "f01_0.3s.jpg",
+        "f02_1.0s.jpg",
+        "f03_2.0s.jpg",
+        "f04_3.0s.jpg",
+        "f05_3.9s.jpg",
+        "f06_5.9s.jpg",
+        "f07_7.9s.jpg",
+        "f08_9.8s.jpg",
+        "f09_11.8s.jpg",
+        "f10_13.7s.jpg",
+        "f11_15.7s.jpg",
+        "f12_17.7s.jpg",
+        "f13_19.6s.jpg",
+        "f14_21.6s.jpg",
+        "f15_23.6s.jpg",
+        "f16_25.5s.jpg",
+        "f17_27.5s.jpg",
+        "f18_29.5s.jpg",
+        "f19_31.4s.jpg",
+        "f20_33.4s.jpg",
+        "f21_35.3s.jpg",
+        "f22_37.3s.jpg",
+        "f23_39.3s.jpg",
+        "f24_41.1s.jpg"
+      ],
+      "frame_times": [
+        0.1,
+        0.3,
+        1.0,
+        2.0,
+        3.0,
+        3.9,
+        5.9,
+        7.9,
+        9.8,
+        11.8,
+        13.7,
+        15.7,
+        17.7,
+        19.6,
+        21.6,
+        23.6,
+        25.5,
+        27.5,
+        29.5,
+        31.4,
+        33.4,
+        35.3,
+        37.3,
+        39.3,
+        41.1
+      ],
+      "transcript": "올해 통틀어 가장 크게 따끔 BULF 히든 링크 플러스입니다 국가대표가 선택한 뱃살 관리 압도적 1위 뱃살 찹쯥기 아쿠스터가 누적 판매 150만 개 돌파 기념으로 이번 BULF 유품 맞을 싹 뺀 공장 출고가로 풀려요 까다롭기로 소문난 동양인 체형 데이터 100만 개를 정리를 분석해 특수 제작한 115도 황금 각도 아쿠스터 한 번 비틀 때마다 옆구리 근육 6겹이 층층이 조여지면서 단 몇 번의 회전만으로 느슨해진 속팔력이 차오른다는데 이제 이거 하나면 구겨진 삼겹 뱃살? 개미얼이 되는 건 시간 문제죠 대신 구매할 때 주의사항 권만 대충 뺏긴 짭쿠스터 사면 곧 날리고 허리까지 박살 나니까 발판각 1도까지 진심인 오리지날 뱃살 찹쯥기 아쿠스터를 사셔야 해요 이 히든 링크 발견하신 분들 지금 사면 앉은 자리에서 4만원 버시는 거니까 이 압도적인 혜택 빨리 받아가세요",
+      "analyzed": true,
+      "base": {
+        "hook_type": "시크릿 링크 유출형",
+        "first_3s": "선글라스 낀 의인화 아큐스터가 무대에서 '잠깐!!!' + '블프 비밀링크 유출 사상최초 공장 출고가'",
+        "appeal_angle": "뱃살·옆구리 + 블프 가격",
+        "cta": "히든 링크 발견한 분들 지금 사면 4만원 버는 것",
+        "keywords": [
+          "블프",
+          "히든링크",
+          "공장 출고가",
+          "누적 150만개",
+          "115도 황금각도",
+          "4만원 할인"
+        ]
+      },
+      "audio": {
+        "opening_line": "올해 통틀어 가장 크게 따끔 BULF 히든 링크 풀립니다",
+        "voice_style": "AI 내레이션(하이텐션)",
+        "narration_mode": "보이스오버 오퍼형"
+      },
+      "visual": {
+        "format": "AI 3D 의인화 캐릭터+제품 스펙 카드",
+        "mechanism_viz": "115도 각도·옆구리 근육 6겹 조임 설명",
+        "before_after": "없음",
+        "subtitle_style": "상단 고정 오퍼 헤더+중앙 자막"
+      },
+      "target": {
+        "gender": "여성",
+        "age": "30·40대",
+        "segment": "뱃살 관리·할인 대기층",
+        "appeal_axis": "가격 이득·희소성"
+      },
+      "trust": {
+        "evidence": "누적 150만개, 체형 데이터 100만개, 국가대표 선택",
+        "refund": "없음",
+        "discount": "공장 출고가·4만원 할인",
+        "compliance": "국가대표 선택·데이터 수치 근거 확인 필요, 타사 '짭쿠스터' 비방 표현 주의"
+      },
+      "one_liner": "블프 시즌에 '비밀링크 유출' 프레임으로 할인을 특종처럼 포장하고, 캐릭터·황금각도로 제품 정체성까지 짧게 챙긴 오퍼형.",
+      "why": "시즌 오퍼를 희소성 서사로 감싸 짧은 길이 안에 '지금 사야 할 이유'를 선명하게 줌. 시즌 종료 후엔 수명 짧음."
+    },
+    {
       "key": "tw신혼부부20초Ⅰ_AN",
       "rank_note": "top",
-      "roas": 3.01,
-      "spend": 826356.0,
-      "ctr": 1.53,
-      "cvr": 3.98,
-      "cpa": 17662,
-      "purchases": 46.786525,
-      "real_rev": 2211200,
-      "real_orders": 41,
-      "real_spend": 826356.0,
-      "real_roas": 2.68,
+      "roas": 2.54,
+      "spend": 1500925.0,
+      "ctr": 1.64,
+      "cvr": 3.46,
+      "cpa": 20608,
+      "purchases": 72.831422,
+      "real_rev": 3061400,
+      "real_orders": 57,
+      "real_spend": 1500925.0,
+      "real_roas": 2.04,
       "platforms": [
         "google",
         "meta",
@@ -320,33 +854,33 @@
       ],
       "platform_metrics": {
         "google": {
-          "spend": 247412.0,
-          "revenue": 1147532.0,
-          "roas": 4.64,
-          "ctr": 1.46,
-          "cvr": 2.84,
-          "cpa": 11356,
-          "purchases": 21.786525,
+          "spend": 337835.0,
+          "revenue": 1174552.0,
+          "roas": 3.48,
+          "ctr": 1.47,
+          "cvr": 2.08,
+          "cpa": 14176,
+          "purchases": 23.831422,
           "hook_rate": null,
           "hold_rate": null,
-          "play50": 23.0,
-          "completion": 12.5,
+          "play50": 20.1,
+          "completion": 10.0,
           "ret_curve": [
             100.0,
-            31.2,
-            23.0,
-            17.9,
-            12.5
+            27.7,
+            20.1,
+            15.3,
+            10.0
           ]
         },
         "tiktok": {
-          "spend": 13034.0,
-          "revenue": 48878.0,
-          "roas": 3.75,
-          "ctr": 1.44,
-          "cvr": 7.69,
-          "cpa": 13034,
-          "purchases": 1.0,
+          "spend": 10701.0,
+          "revenue": 0.0,
+          "roas": 0.0,
+          "ctr": 0.65,
+          "cvr": 0.0,
+          "cpa": null,
+          "purchases": 0.0,
           "hook_rate": null,
           "hold_rate": null,
           "play50": null,
@@ -354,34 +888,34 @@
           "ret_curve": null
         },
         "meta": {
-          "spend": 565910.0,
-          "revenue": 1292200.0,
+          "spend": 1152389.0,
+          "revenue": 2632300.0,
           "roas": 2.28,
-          "ctr": 1.71,
-          "cvr": 6.05,
-          "cpa": 23580,
-          "purchases": 24.0,
-          "hook_rate": 31.1,
-          "hold_rate": 34.4,
+          "ctr": 1.92,
+          "cvr": 5.13,
+          "cpa": 23518,
+          "purchases": 49.0,
+          "hook_rate": 34.0,
+          "hold_rate": 34.3,
           "play50": null,
           "completion": null,
           "ret_curve": [
             100,
-            75,
-            44,
-            31,
-            25,
+            78,
+            47,
+            34,
+            28,
+            24,
             22,
             20,
+            19,
             18,
             17,
-            16,
             16,
             15,
             14,
             13,
             12,
-            11,
             6,
             0,
             0,
@@ -393,110 +927,110 @@
       },
       "demo": {
         "source": "meta",
-        "pur_total": 24,
-        "imp_total": 23180,
+        "pur_total": 49,
+        "imp_total": 49827,
         "buckets": [
           {
             "age": "18-24",
             "gender": "female",
-            "pur": 0,
-            "imp": 199
+            "pur": 1,
+            "imp": 567
           },
           {
             "age": "18-24",
             "gender": "male",
             "pur": 0,
-            "imp": 65
+            "imp": 170
           },
           {
             "age": "18-24",
             "gender": "unknown",
             "pur": 0,
-            "imp": 8
+            "imp": 17
           },
           {
             "age": "25-34",
             "gender": "female",
-            "pur": 6,
-            "imp": 2144
+            "pur": 7,
+            "imp": 5379
           },
           {
             "age": "25-34",
             "gender": "male",
-            "pur": 1,
-            "imp": 1001
+            "pur": 2,
+            "imp": 2035
           },
           {
             "age": "25-34",
             "gender": "unknown",
             "pur": 0,
-            "imp": 42
+            "imp": 95
           },
           {
             "age": "35-44",
             "gender": "female",
-            "pur": 6,
-            "imp": 6043
+            "pur": 13,
+            "imp": 14484
           },
           {
             "age": "35-44",
             "gender": "male",
             "pur": 2,
-            "imp": 4486
+            "imp": 7822
           },
           {
             "age": "35-44",
             "gender": "unknown",
             "pur": 0,
-            "imp": 76
+            "imp": 166
           },
           {
             "age": "45-54",
             "gender": "female",
-            "pur": 3,
-            "imp": 4000
+            "pur": 10,
+            "imp": 9678
           },
           {
             "age": "45-54",
             "gender": "male",
-            "pur": 3,
-            "imp": 3309
+            "pur": 6,
+            "imp": 5643
           },
           {
             "age": "45-54",
             "gender": "unknown",
             "pur": 0,
-            "imp": 39
+            "imp": 83
           },
           {
             "age": "55-64",
             "gender": "female",
-            "pur": 1,
-            "imp": 894
+            "pur": 2,
+            "imp": 2081
           },
           {
             "age": "55-64",
             "gender": "male",
-            "pur": 1,
-            "imp": 785
+            "pur": 6,
+            "imp": 1403
           },
           {
             "age": "55-64",
             "gender": "unknown",
             "pur": 0,
-            "imp": 6
+            "imp": 15
           },
           {
             "age": "65+",
             "gender": "female",
             "pur": 0,
-            "imp": 44
+            "imp": 94
           },
           {
             "age": "65+",
             "gender": "male",
-            "pur": 1,
-            "imp": 36
+            "pur": 0,
+            "imp": 92
           },
           {
             "age": "65+",
@@ -607,18 +1141,304 @@
       "why": "사연형 소재가 많은 제품에서 노래와 부부 코미디라 결이 새롭고 길이가 짧아 끝까지 보기 쉬움. 사용법이 화면에 계속 보여 설명이 필요 없는 점도 강점. 환불·할인 같은 구매 명분은 빠져 있어, 마지막에 오퍼 한 줄을 붙인 변형을 시험해볼 만함."
     },
     {
-      "key": "tw리스선언Ⅰ_AN",
+      "key": "tw사내메신저오발송Ⅰ_AN",
       "rank_note": "top",
-      "roas": 2.67,
-      "spend": 4559797.0,
-      "ctr": 2.58,
-      "cvr": 1.82,
-      "cpa": 19321,
-      "purchases": 236.001674,
-      "real_rev": 7342400,
-      "real_orders": 141,
-      "real_spend": 4559797.0,
-      "real_roas": 1.61,
+      "roas": 2.26,
+      "spend": 1957841.0,
+      "ctr": 2.5,
+      "cvr": 2.51,
+      "cpa": 24015,
+      "purchases": 81.525497,
+      "real_rev": 2499700,
+      "real_orders": 48,
+      "real_spend": 1957841.0,
+      "real_roas": 1.28,
+      "platforms": [
+        "google",
+        "meta"
+      ],
+      "platform_metrics": {
+        "google": {
+          "spend": 430214.0,
+          "revenue": 2032377.0,
+          "roas": 4.72,
+          "ctr": 1.74,
+          "cvr": 2.31,
+          "cpa": 12461,
+          "purchases": 34.525497,
+          "hook_rate": null,
+          "hold_rate": null,
+          "play50": 12.2,
+          "completion": 4.2,
+          "ret_curve": [
+            100.0,
+            22.0,
+            12.2,
+            10.1,
+            4.2
+          ]
+        },
+        "meta": {
+          "spend": 1527627.0,
+          "revenue": 2393000.0,
+          "roas": 1.57,
+          "ctr": 3.99,
+          "cvr": 2.69,
+          "cpa": 32503,
+          "purchases": 47.0,
+          "hook_rate": 65.0,
+          "hold_rate": 60.4,
+          "play50": null,
+          "completion": null,
+          "ret_curve": [
+            100,
+            89,
+            74,
+            67,
+            61,
+            55,
+            52,
+            50,
+            49,
+            48,
+            47,
+            46,
+            45,
+            44,
+            42,
+            41,
+            32,
+            31,
+            26,
+            18,
+            14,
+            15
+          ]
+        }
+      },
+      "demo": {
+        "source": "meta",
+        "pur_total": 47,
+        "imp_total": 43769,
+        "buckets": [
+          {
+            "age": "18-24",
+            "gender": "female",
+            "pur": 0,
+            "imp": 472
+          },
+          {
+            "age": "18-24",
+            "gender": "male",
+            "pur": 0,
+            "imp": 45
+          },
+          {
+            "age": "18-24",
+            "gender": "unknown",
+            "pur": 0,
+            "imp": 4
+          },
+          {
+            "age": "25-34",
+            "gender": "female",
+            "pur": 6,
+            "imp": 6897
+          },
+          {
+            "age": "25-34",
+            "gender": "male",
+            "pur": 0,
+            "imp": 359
+          },
+          {
+            "age": "25-34",
+            "gender": "unknown",
+            "pur": 0,
+            "imp": 25
+          },
+          {
+            "age": "35-44",
+            "gender": "female",
+            "pur": 26,
+            "imp": 20476
+          },
+          {
+            "age": "35-44",
+            "gender": "male",
+            "pur": 0,
+            "imp": 1121
+          },
+          {
+            "age": "35-44",
+            "gender": "unknown",
+            "pur": 0,
+            "imp": 114
+          },
+          {
+            "age": "45-54",
+            "gender": "female",
+            "pur": 11,
+            "imp": 11477
+          },
+          {
+            "age": "45-54",
+            "gender": "male",
+            "pur": 1,
+            "imp": 935
+          },
+          {
+            "age": "45-54",
+            "gender": "unknown",
+            "pur": 0,
+            "imp": 65
+          },
+          {
+            "age": "55-64",
+            "gender": "female",
+            "pur": 3,
+            "imp": 1465
+          },
+          {
+            "age": "55-64",
+            "gender": "male",
+            "pur": 0,
+            "imp": 209
+          },
+          {
+            "age": "55-64",
+            "gender": "unknown",
+            "pur": 0,
+            "imp": 12
+          },
+          {
+            "age": "65+",
+            "gender": "female",
+            "pur": 0,
+            "imp": 78
+          },
+          {
+            "age": "65+",
+            "gender": "male",
+            "pur": 0,
+            "imp": 15
+          }
+        ]
+      },
+      "duration": 88.4,
+      "frames": [
+        "f00_0.1s.jpg",
+        "f01_0.3s.jpg",
+        "f02_1.0s.jpg",
+        "f03_2.0s.jpg",
+        "f04_3.0s.jpg",
+        "f05_4.2s.jpg",
+        "f06_8.4s.jpg",
+        "f07_12.6s.jpg",
+        "f08_16.8s.jpg",
+        "f09_21.1s.jpg",
+        "f10_25.3s.jpg",
+        "f11_29.5s.jpg",
+        "f12_33.7s.jpg",
+        "f13_37.9s.jpg",
+        "f14_42.1s.jpg",
+        "f15_46.3s.jpg",
+        "f16_50.5s.jpg",
+        "f17_54.7s.jpg",
+        "f18_59.0s.jpg",
+        "f19_63.2s.jpg",
+        "f20_67.4s.jpg",
+        "f21_71.6s.jpg",
+        "f22_75.8s.jpg",
+        "f23_80.0s.jpg",
+        "f24_84.2s.jpg",
+        "f25_88.3s.jpg"
+      ],
+      "frame_times": [
+        0.1,
+        0.3,
+        1.0,
+        2.0,
+        3.0,
+        4.2,
+        8.4,
+        12.6,
+        16.8,
+        21.1,
+        25.3,
+        29.5,
+        33.7,
+        37.9,
+        42.1,
+        46.3,
+        50.5,
+        54.7,
+        59.0,
+        63.2,
+        67.4,
+        71.6,
+        75.8,
+        80.0,
+        84.2,
+        88.3
+      ],
+      "transcript": "비겁비겁 또 시작이다. 이쯤 되면 자기 관리 못하는 것도 팀의 민폐 아니야? 팀 톡방에 제 저격글 올라오고 3초만에 삭제됐습니다. 수치심에 그대로 화장실로 뛰어가 입 틀어맞고 한참을 울었어요. 근데 막상 거울 앞에서 육중한 제 몸 보니까 그 말이 납득되더라고요. 틀린 말도 아니네. 그 사실이 너무 비참해서 3일 내내 맹물만 마셨는데 위경연화서 결국 응급실 다녀왔습니다. 고다 못한 필라테스 강사 친구가 이걸 주면서 말하더라고요. 마음 급한 건 알겠는데 무작정 굳는 건 진짜 하수돌이나 하는 짓이야. 원래 뱃살엔 트위스트 플랭크가 지빵인데 너처럼 코어 힘 없으면 허리부터 나가거든? 이건 그 원리를 그대로 담은 거라 그냥 위에 올라가서 밟고 돌리기만 하면 돼. 허리 부담 없이 엑스차 속근육을 정확하게 조여줘서 뱃살 지방만 집중적으로 태워줄 거야. 와 밟자마자 욕 나올 만큼 아프긴 하더라고요. 그래도 뒤에서 또 조리 돌림 당하기 죽기보다 싫어서 이 악물고 악착같이 돌렸어요. 신기하게도 이거 밟은 바로 다음날 부터 퀘변 터졌어요. 매일 모닝동으로 아래 배에 꽉 찬 묵직한 것들이 쫙 쏟으니까 불룩하던 배가 며칠 만에 홀쭉해지더라고요. 2주 차에는 숨 막히게 조이던 바지에 주먹 하나가 들어갈 정도로 넉넉해졌어요. 요즘은 탕비실에서 만나는 직원마다 살 도대체 어떻게 뺀 거냐고 캐묻더라고요. 언니들 군지만 말고 엑스코어 근육 제대로 조여 보세요. 160에 86박 했던 저도 이거 하나로 앞자리 5로 만들었습니다. 효과 없으면 100% 환불이니 믿져야 본전입니다. 딱 2주만 돌려보세요.",
+      "analyzed": true,
+      "base": {
+        "hook_type": "수치심 사연 훅(사내 메신저 저격글 오발송)",
+        "first_3s": "상단 고정 제목 '배 나온 30대 여직원 사내메신저 공개처형;' + 남자 동료의 '하.. 삐걱삐걱 또 시작이다'",
+        "appeal_angle": "뱃살로 모욕당한 직장인의 반전 감량담",
+        "cta": "효과 없으면 100% 환불, 딱 2주만 돌려보세요",
+        "keywords": [
+          "사내메신저",
+          "공개처형",
+          "뱃살",
+          "트위스트 플랭크",
+          "X코어",
+          "쾌변",
+          "2주",
+          "환불"
+        ]
+      },
+      "audio": {
+        "opening_line": "하.. 삐걱삐걱 또 시작이다. 이쯤 되면 자기 관리 못하는 것도 팀의 민폐 아니야?",
+        "voice_style": "남자 동료 대사로 시작해 여성 1인칭 고백 톤",
+        "narration_mode": "1인칭 사연 후기"
+      },
+      "visual": {
+        "format": "AI 웹툰풍 애니",
+        "mechanism_viz": "복부 X자 속근육을 지방층이 감싼 그래픽, 장 투시 그래픽",
+        "before_after": "있음(애니 캐릭터의 체형 변화·바지 여유)",
+        "subtitle_style": "상단 고정 제목(초록·흰색)+중앙 검정 박스 자막"
+      },
+      "target": {
+        "gender": "여성",
+        "age": "30대",
+        "segment": "뱃살이 고민인 직장인 여성",
+        "appeal_axis": "수치심 해소·주변의 인정"
+      },
+      "trust": {
+        "evidence": "필라테스 강사 친구의 추천, 트위스트 플랭크 원리, 1인칭 감량 후기",
+        "refund": "100% 환불 보장",
+        "discount": "–",
+        "compliance": "⚠ '뱃살 지방만 집중적으로 태운다' 부위 감량 단정, 다음날 쾌변 등 장 기능 효능, 체중 앞자리 변화 후기 과장, 외모 비하·신체 수치심 자극(메타 개인 속성 정책 주의), 굶다가 응급실 간 묘사"
+      },
+      "one_liner": "저격글을 보내고 3초 만에 지웠다는 설정이 직장인에게 실감 나고, 상단 제목이 끝까지 사연의 긴장을 붙잡아 줌. 모욕에서 인정으로 뒤집히는 구조가 또렷함.",
+      "why": "오발송 사연으로 몰입을 만들고 필라테스 강사 친구의 입을 빌려 원리를 설명해 광고 티가 덜 남. 쾌변·바지 핏·동료 반응으로 변화를 단계별로 보여주고 환불 보장으로 닫는 흐름이 탄탄함. 단톡오발송 등 같은 오발송 계열이라 소재 간 피로 누적은 주의."
+    },
+    {
+      "key": "tw아저씨셋20초Ⅰ_AN",
+      "rank_note": "top",
+      "roas": 2.26,
+      "spend": 502465.0,
+      "ctr": 2.26,
+      "cvr": 0.62,
+      "cpa": 22600,
+      "purchases": 22.233277,
+      "real_rev": 694500,
+      "real_orders": 13,
+      "real_spend": 502465.0,
+      "real_roas": 1.38,
       "platforms": [
         "google",
         "meta",
@@ -626,33 +1446,33 @@
       ],
       "platform_metrics": {
         "google": {
-          "spend": 2237672.0,
-          "revenue": 7653437.0,
-          "roas": 3.42,
-          "ctr": 2.2,
-          "cvr": 1.56,
-          "cpa": 15018,
-          "purchases": 149.001674,
+          "spend": 467595.0,
+          "revenue": 1009263.0,
+          "roas": 2.16,
+          "ctr": 2.25,
+          "cvr": 0.58,
+          "cpa": 23110,
+          "purchases": 20.233277,
           "hook_rate": null,
           "hold_rate": null,
-          "play50": 16.2,
-          "completion": 3.9,
+          "play50": 68.8,
+          "completion": 57.2,
           "ret_curve": [
             100.0,
-            27.7,
-            16.2,
-            11.5,
-            3.9
+            96.1,
+            68.8,
+            61.2,
+            57.2
           ]
         },
         "tiktok": {
-          "spend": 40286.0,
-          "revenue": 94672.0,
-          "roas": 2.35,
-          "ctr": 11.0,
-          "cvr": 0.36,
-          "cpa": 20143,
-          "purchases": 2.0,
+          "spend": 1917.0,
+          "revenue": 0.0,
+          "roas": 0.0,
+          "ctr": 11.83,
+          "cvr": 0.0,
+          "cpa": null,
+          "purchases": 0.0,
           "hook_rate": null,
           "hold_rate": null,
           "play50": null,
@@ -660,155 +1480,404 @@
           "ret_curve": null
         },
         "meta": {
-          "spend": 2281839.0,
-          "revenue": 4426600.0,
-          "roas": 1.94,
-          "ctr": 4.55,
-          "cvr": 2.96,
-          "cpa": 26845,
-          "purchases": 85.0,
-          "hook_rate": 63.7,
-          "hold_rate": 51.7,
+          "spend": 32953.0,
+          "revenue": 128700.0,
+          "roas": 3.91,
+          "ctr": 2.16,
+          "cvr": 6.9,
+          "cpa": 16476,
+          "purchases": 2.0,
+          "hook_rate": 44.1,
+          "hold_rate": 21.1,
           "play50": null,
           "completion": null,
           "ret_curve": [
             100,
             86,
-            73,
-            66,
-            60,
-            53,
-            48,
-            45,
-            43,
-            43,
-            42,
-            41,
+            61,
+            47,
             40,
-            39,
-            37,
-            35,
-            29,
+            32,
             27,
             22,
+            20,
+            18,
             17,
+            16,
+            14,
             13,
-            12
+            12,
+            10,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
           ]
         }
       },
       "demo": {
         "source": "meta",
-        "pur_total": 85,
-        "imp_total": 63094,
+        "pur_total": 2,
+        "imp_total": 1343,
+        "buckets": [
+          {
+            "age": "18-24",
+            "gender": "female",
+            "pur": 0,
+            "imp": 6
+          },
+          {
+            "age": "18-24",
+            "gender": "male",
+            "pur": 0,
+            "imp": 5
+          },
+          {
+            "age": "25-34",
+            "gender": "female",
+            "pur": 0,
+            "imp": 63
+          },
+          {
+            "age": "25-34",
+            "gender": "male",
+            "pur": 0,
+            "imp": 85
+          },
+          {
+            "age": "35-44",
+            "gender": "female",
+            "pur": 0,
+            "imp": 202
+          },
+          {
+            "age": "35-44",
+            "gender": "male",
+            "pur": 0,
+            "imp": 374
+          },
+          {
+            "age": "35-44",
+            "gender": "unknown",
+            "pur": 0,
+            "imp": 1
+          },
+          {
+            "age": "45-54",
+            "gender": "female",
+            "pur": 1,
+            "imp": 181
+          },
+          {
+            "age": "45-54",
+            "gender": "male",
+            "pur": 0,
+            "imp": 283
+          },
+          {
+            "age": "45-54",
+            "gender": "unknown",
+            "pur": 0,
+            "imp": 3
+          },
+          {
+            "age": "55-64",
+            "gender": "female",
+            "pur": 0,
+            "imp": 55
+          },
+          {
+            "age": "55-64",
+            "gender": "male",
+            "pur": 1,
+            "imp": 78
+          },
+          {
+            "age": "65+",
+            "gender": "female",
+            "pur": 0,
+            "imp": 3
+          },
+          {
+            "age": "65+",
+            "gender": "male",
+            "pur": 0,
+            "imp": 4
+          }
+        ]
+      },
+      "duration": 18.0,
+      "frames": [
+        "f00_0.1s.jpg",
+        "f01_0.3s.jpg",
+        "f02_0.9s.jpg",
+        "f03_1.0s.jpg",
+        "f04_1.7s.jpg",
+        "f05_2.0s.jpg",
+        "f06_2.6s.jpg",
+        "f07_3.0s.jpg",
+        "f08_3.4s.jpg",
+        "f09_4.3s.jpg",
+        "f10_5.1s.jpg",
+        "f11_6.0s.jpg",
+        "f12_6.9s.jpg",
+        "f13_7.7s.jpg",
+        "f14_8.6s.jpg",
+        "f15_9.4s.jpg",
+        "f16_10.3s.jpg",
+        "f17_11.1s.jpg",
+        "f18_12.0s.jpg",
+        "f19_12.9s.jpg",
+        "f20_13.7s.jpg",
+        "f21_14.6s.jpg",
+        "f22_15.4s.jpg",
+        "f23_16.3s.jpg",
+        "f24_17.1s.jpg",
+        "f25_17.9s.jpg"
+      ],
+      "frame_times": [
+        0.1,
+        0.3,
+        0.9,
+        1.0,
+        1.7,
+        2.0,
+        2.6,
+        3.0,
+        3.4,
+        4.3,
+        5.1,
+        6.0,
+        6.9,
+        7.7,
+        8.6,
+        9.4,
+        10.3,
+        11.1,
+        12.0,
+        12.9,
+        13.7,
+        14.6,
+        15.4,
+        16.3,
+        17.1,
+        17.9
+      ],
+      "transcript": "아큐스터 운동 귀찮아 아큐스터 하루 10분 아큐스터 아 아 아 아 발바닥 꾹꾹 거리는 빙글 밟고 돌려 렛츠 랩 비트 비틀 아큐스터 뱃살 고민 탑 파 아큐스터",
+      "analyzed": false,
+      "base": {},
+      "audio": {},
+      "visual": {},
+      "target": {},
+      "trust": {},
+      "one_liner": "",
+      "why": ""
+    },
+    {
+      "key": "tw리스선언Ⅰ_AN",
+      "rank_note": "top",
+      "roas": 2.06,
+      "spend": 3733647.0,
+      "ctr": 2.93,
+      "cvr": 1.81,
+      "cpa": 24994,
+      "purchases": 149.383243,
+      "real_rev": 6068200,
+      "real_orders": 118,
+      "real_spend": 3733647.0,
+      "real_roas": 1.63,
+      "platforms": [
+        "google",
+        "meta",
+        "tiktok"
+      ],
+      "platform_metrics": {
+        "google": {
+          "spend": 916638.0,
+          "revenue": 2869326.0,
+          "roas": 3.13,
+          "ctr": 2.28,
+          "cvr": 1.22,
+          "cpa": 16551,
+          "purchases": 55.383243,
+          "hook_rate": null,
+          "hold_rate": null,
+          "play50": 16.2,
+          "completion": 4.1,
+          "ret_curve": [
+            100.0,
+            28.2,
+            16.2,
+            11.6,
+            4.1
+          ]
+        },
+        "tiktok": {
+          "spend": 2246.0,
+          "revenue": 0.0,
+          "roas": 0.0,
+          "ctr": 11.0,
+          "cvr": 0.0,
+          "cpa": null,
+          "purchases": 0.0,
+          "hook_rate": null,
+          "hold_rate": null,
+          "play50": null,
+          "completion": null,
+          "ret_curve": null
+        },
+        "meta": {
+          "spend": 2814763.0,
+          "revenue": 4813900.0,
+          "roas": 1.71,
+          "ctr": 4.49,
+          "cvr": 2.53,
+          "cpa": 29944,
+          "purchases": 94.0,
+          "hook_rate": 64.1,
+          "hold_rate": 50.4,
+          "play50": null,
+          "completion": null,
+          "ret_curve": [
+            100,
+            85,
+            73,
+            66,
+            60,
+            52,
+            47,
+            44,
+            42,
+            41,
+            41,
+            40,
+            39,
+            38,
+            36,
+            34,
+            29,
+            26,
+            22,
+            17,
+            13,
+            11
+          ]
+        }
+      },
+      "demo": {
+        "source": "meta",
+        "pur_total": 94,
+        "imp_total": 82649,
         "buckets": [
           {
             "age": "18-24",
             "gender": "female",
             "pur": 1,
-            "imp": 313
+            "imp": 534
           },
           {
             "age": "18-24",
             "gender": "male",
             "pur": 0,
-            "imp": 218
+            "imp": 483
           },
           {
             "age": "18-24",
             "gender": "unknown",
             "pur": 0,
-            "imp": 9
+            "imp": 11
           },
           {
             "age": "25-34",
             "gender": "female",
-            "pur": 4,
-            "imp": 5389
+            "pur": 9,
+            "imp": 7923
           },
           {
             "age": "25-34",
             "gender": "male",
-            "pur": 2,
-            "imp": 4570
+            "pur": 5,
+            "imp": 8503
           },
           {
             "age": "25-34",
             "gender": "unknown",
             "pur": 0,
-            "imp": 73
+            "imp": 138
           },
           {
             "age": "35-44",
             "gender": "female",
             "pur": 21,
-            "imp": 13643
+            "imp": 16629
           },
           {
             "age": "35-44",
             "gender": "male",
-            "pur": 17,
-            "imp": 15998
+            "pur": 22,
+            "imp": 20796
           },
           {
             "age": "35-44",
             "gender": "unknown",
             "pur": 0,
-            "imp": 191
+            "imp": 293
           },
           {
             "age": "45-54",
             "gender": "female",
-            "pur": 9,
-            "imp": 7092
+            "pur": 6,
+            "imp": 7503
           },
           {
             "age": "45-54",
             "gender": "male",
             "pur": 13,
-            "imp": 10081
+            "imp": 12507
           },
           {
             "age": "45-54",
             "gender": "unknown",
             "pur": 0,
-            "imp": 108
+            "imp": 137
           },
           {
             "age": "55-64",
             "gender": "female",
-            "pur": 6,
-            "imp": 1787
+            "pur": 5,
+            "imp": 1949
           },
           {
             "age": "55-64",
             "gender": "male",
             "pur": 12,
-            "imp": 3229
+            "imp": 4599
           },
           {
             "age": "55-64",
             "gender": "unknown",
             "pur": 0,
-            "imp": 19
+            "imp": 27
           },
           {
             "age": "65+",
             "gender": "female",
             "pur": 0,
-            "imp": 120
+            "imp": 141
           },
           {
             "age": "65+",
             "gender": "male",
             "pur": 0,
-            "imp": 248
+            "imp": 469
           },
           {
             "age": "65+",
             "gender": "unknown",
             "pur": 0,
-            "imp": 5
+            "imp": 6
           },
           {
             "age": "Unknown",
@@ -919,758 +1988,172 @@
       "why": "남성 뱃살을 '건강'이 아닌 '부부관계'로 걸어 동기를 강하게 만들고, 지방흡입 견적·허리 나가는 플랭크로 대안을 제거한 뒤 제품을 쉬운 해법으로 제시. 같은 골격의 성별 미러링이 통한다는 사례"
     },
     {
-      "key": "tw사내메신저오발송Ⅰ_AN",
-      "rank_note": "top",
-      "roas": 2.34,
-      "spend": 1453777.0,
-      "ctr": 2.8,
-      "cvr": 3.45,
-      "cpa": 23051,
-      "purchases": 63.068784,
-      "real_rev": 2726200,
-      "real_orders": 52,
-      "real_spend": 1453777.0,
-      "real_roas": 1.88,
-      "platforms": [
-        "google",
-        "meta"
-      ],
-      "platform_metrics": {
-        "google": {
-          "spend": 125552.0,
-          "revenue": 587328.0,
-          "roas": 4.68,
-          "ctr": 1.83,
-          "cvr": 2.3,
-          "cpa": 12469,
-          "purchases": 10.068784,
-          "hook_rate": null,
-          "hold_rate": null,
-          "play50": 12.2,
-          "completion": 4.7,
-          "ret_curve": [
-            100.0,
-            21.5,
-            12.2,
-            10.1,
-            4.7
-          ]
-        },
-        "meta": {
-          "spend": 1328225.0,
-          "revenue": 2814000.0,
-          "roas": 2.12,
-          "ctr": 3.36,
-          "cvr": 3.8,
-          "cpa": 25061,
-          "purchases": 53.0,
-          "hook_rate": 62.7,
-          "hold_rate": 58.0,
-          "play50": null,
-          "completion": null,
-          "ret_curve": [
-            100,
-            88,
-            72,
-            65,
-            59,
-            53,
-            50,
-            48,
-            46,
-            45,
-            45,
-            44,
-            43,
-            42,
-            40,
-            38,
-            29,
-            28,
-            22,
-            15,
-            12,
-            13
-          ]
-        }
-      },
-      "demo": {
-        "source": "meta",
-        "pur_total": 53,
-        "imp_total": 41466,
-        "buckets": [
-          {
-            "age": "18-24",
-            "gender": "female",
-            "pur": 0,
-            "imp": 466
-          },
-          {
-            "age": "18-24",
-            "gender": "male",
-            "pur": 0,
-            "imp": 72
-          },
-          {
-            "age": "18-24",
-            "gender": "unknown",
-            "pur": 0,
-            "imp": 2
-          },
-          {
-            "age": "25-34",
-            "gender": "female",
-            "pur": 4,
-            "imp": 6109
-          },
-          {
-            "age": "25-34",
-            "gender": "male",
-            "pur": 0,
-            "imp": 986
-          },
-          {
-            "age": "25-34",
-            "gender": "unknown",
-            "pur": 0,
-            "imp": 15
-          },
-          {
-            "age": "35-44",
-            "gender": "female",
-            "pur": 26,
-            "imp": 16400
-          },
-          {
-            "age": "35-44",
-            "gender": "male",
-            "pur": 2,
-            "imp": 4038
-          },
-          {
-            "age": "35-44",
-            "gender": "unknown",
-            "pur": 0,
-            "imp": 76
-          },
-          {
-            "age": "45-54",
-            "gender": "female",
-            "pur": 17,
-            "imp": 8638
-          },
-          {
-            "age": "45-54",
-            "gender": "male",
-            "pur": 2,
-            "imp": 2833
-          },
-          {
-            "age": "45-54",
-            "gender": "unknown",
-            "pur": 0,
-            "imp": 60
-          },
-          {
-            "age": "55-64",
-            "gender": "female",
-            "pur": 2,
-            "imp": 1177
-          },
-          {
-            "age": "55-64",
-            "gender": "male",
-            "pur": 0,
-            "imp": 486
-          },
-          {
-            "age": "55-64",
-            "gender": "unknown",
-            "pur": 0,
-            "imp": 10
-          },
-          {
-            "age": "65+",
-            "gender": "female",
-            "pur": 0,
-            "imp": 69
-          },
-          {
-            "age": "65+",
-            "gender": "male",
-            "pur": 0,
-            "imp": 26
-          },
-          {
-            "age": "65+",
-            "gender": "unknown",
-            "pur": 0,
-            "imp": 1
-          },
-          {
-            "age": "Unknown",
-            "gender": "female",
-            "pur": 0,
-            "imp": 2
-          }
-        ]
-      },
-      "duration": 88.4,
-      "frames": [
-        "f00_0.1s.jpg",
-        "f01_0.3s.jpg",
-        "f02_1.0s.jpg",
-        "f03_2.0s.jpg",
-        "f04_3.0s.jpg",
-        "f05_4.2s.jpg",
-        "f06_8.4s.jpg",
-        "f07_12.6s.jpg",
-        "f08_16.8s.jpg",
-        "f09_21.1s.jpg",
-        "f10_25.3s.jpg",
-        "f11_29.5s.jpg",
-        "f12_33.7s.jpg",
-        "f13_37.9s.jpg",
-        "f14_42.1s.jpg",
-        "f15_46.3s.jpg",
-        "f16_50.5s.jpg",
-        "f17_54.7s.jpg",
-        "f18_59.0s.jpg",
-        "f19_63.2s.jpg",
-        "f20_67.4s.jpg",
-        "f21_71.6s.jpg",
-        "f22_75.8s.jpg",
-        "f23_80.0s.jpg",
-        "f24_84.2s.jpg",
-        "f25_88.3s.jpg"
-      ],
-      "frame_times": [
-        0.1,
-        0.3,
-        1.0,
-        2.0,
-        3.0,
-        4.2,
-        8.4,
-        12.6,
-        16.8,
-        21.1,
-        25.3,
-        29.5,
-        33.7,
-        37.9,
-        42.1,
-        46.3,
-        50.5,
-        54.7,
-        59.0,
-        63.2,
-        67.4,
-        71.6,
-        75.8,
-        80.0,
-        84.2,
-        88.3
-      ],
-      "transcript": "비겁비겁 또 시작이다. 이쯤 되면 자기 관리 못하는 것도 팀의 민폐 아니야? 팀 톡방에 제 저격글 올라오고 3초만에 삭제됐습니다. 수치심에 그대로 화장실로 뛰어가 입 틀어맞고 한참을 울었어요. 근데 막상 거울 앞에서 육중한 제 몸 보니까 그 말이 납득되더라고요. 틀린 말도 아니네. 그 사실이 너무 비참해서 3일 내내 맹물만 마셨는데 위경연화서 결국 응급실 다녀왔습니다. 고다 못한 필라테스 강사 친구가 이걸 주면서 말하더라고요. 마음 급한 건 알겠는데 무작정 굳는 건 진짜 하수돌이나 하는 짓이야. 원래 뱃살엔 트위스트 플랭크가 지빵인데 너처럼 코어 힘 없으면 허리부터 나가거든? 이건 그 원리를 그대로 담은 거라 그냥 위에 올라가서 밟고 돌리기만 하면 돼. 허리 부담 없이 엑스차 속근육을 정확하게 조여줘서 뱃살 지방만 집중적으로 태워줄 거야. 와 밟자마자 욕 나올 만큼 아프긴 하더라고요. 그래도 뒤에서 또 조리 돌림 당하기 죽기보다 싫어서 이 악물고 악착같이 돌렸어요. 신기하게도 이거 밟은 바로 다음날 부터 퀘변 터졌어요. 매일 모닝동으로 아래 배에 꽉 찬 묵직한 것들이 쫙 쏟으니까 불룩하던 배가 며칠 만에 홀쭉해지더라고요. 2주 차에는 숨 막히게 조이던 바지에 주먹 하나가 들어갈 정도로 넉넉해졌어요. 요즘은 탕비실에서 만나는 직원마다 살 도대체 어떻게 뺀 거냐고 캐묻더라고요. 언니들 군지만 말고 엑스코어 근육 제대로 조여 보세요. 160에 86박 했던 저도 이거 하나로 앞자리 5로 만들었습니다. 효과 없으면 100% 환불이니 믿져야 본전입니다. 딱 2주만 돌려보세요.",
-      "analyzed": true,
-      "base": {
-        "hook_type": "수치심 사연 훅(사내 메신저 저격글 오발송)",
-        "first_3s": "상단 고정 제목 '배 나온 30대 여직원 사내메신저 공개처형;' + 남자 동료의 '하.. 삐걱삐걱 또 시작이다'",
-        "appeal_angle": "뱃살로 모욕당한 직장인의 반전 감량담",
-        "cta": "효과 없으면 100% 환불, 딱 2주만 돌려보세요",
-        "keywords": [
-          "사내메신저",
-          "공개처형",
-          "뱃살",
-          "트위스트 플랭크",
-          "X코어",
-          "쾌변",
-          "2주",
-          "환불"
-        ]
-      },
-      "audio": {
-        "opening_line": "하.. 삐걱삐걱 또 시작이다. 이쯤 되면 자기 관리 못하는 것도 팀의 민폐 아니야?",
-        "voice_style": "남자 동료 대사로 시작해 여성 1인칭 고백 톤",
-        "narration_mode": "1인칭 사연 후기"
-      },
-      "visual": {
-        "format": "AI 웹툰풍 애니",
-        "mechanism_viz": "복부 X자 속근육을 지방층이 감싼 그래픽, 장 투시 그래픽",
-        "before_after": "있음(애니 캐릭터의 체형 변화·바지 여유)",
-        "subtitle_style": "상단 고정 제목(초록·흰색)+중앙 검정 박스 자막"
-      },
-      "target": {
-        "gender": "여성",
-        "age": "30대",
-        "segment": "뱃살이 고민인 직장인 여성",
-        "appeal_axis": "수치심 해소·주변의 인정"
-      },
-      "trust": {
-        "evidence": "필라테스 강사 친구의 추천, 트위스트 플랭크 원리, 1인칭 감량 후기",
-        "refund": "100% 환불 보장",
-        "discount": "–",
-        "compliance": "⚠ '뱃살 지방만 집중적으로 태운다' 부위 감량 단정, 다음날 쾌변 등 장 기능 효능, 체중 앞자리 변화 후기 과장, 외모 비하·신체 수치심 자극(메타 개인 속성 정책 주의), 굶다가 응급실 간 묘사"
-      },
-      "one_liner": "저격글을 보내고 3초 만에 지웠다는 설정이 직장인에게 실감 나고, 상단 제목이 끝까지 사연의 긴장을 붙잡아 줌. 모욕에서 인정으로 뒤집히는 구조가 또렷함.",
-      "why": "오발송 사연으로 몰입을 만들고 필라테스 강사 친구의 입을 빌려 원리를 설명해 광고 티가 덜 남. 쾌변·바지 핏·동료 반응으로 변화를 단계별로 보여주고 환불 보장으로 닫는 흐름이 탄탄함. 단톡오발송 등 같은 오발송 계열이라 소재 간 피로 누적은 주의."
-    },
-    {
-      "key": "tw블프비밀유출Ⅰ_ANP",
-      "rank_note": "top",
-      "roas": 2.29,
-      "spend": 3164928.0,
-      "ctr": 1.88,
-      "cvr": 5.5,
-      "cpa": 23463,
-      "purchases": 134.891238,
-      "real_rev": 4329300,
-      "real_orders": 88,
-      "real_spend": 3164928.0,
-      "real_roas": 1.37,
-      "platforms": [
-        "google",
-        "meta"
-      ],
-      "platform_metrics": {
-        "google": {
-          "spend": 568810.0,
-          "revenue": 2356587.0,
-          "roas": 4.14,
-          "ctr": 1.23,
-          "cvr": 6.33,
-          "cpa": 13578,
-          "purchases": 41.891238,
-          "hook_rate": null,
-          "hold_rate": null,
-          "play50": 17.1,
-          "completion": 13.4,
-          "ret_curve": [
-            100.0,
-            22.7,
-            17.1,
-            14.8,
-            13.4
-          ]
-        },
-        "meta": {
-          "spend": 2596118.0,
-          "revenue": 4884600.0,
-          "roas": 1.88,
-          "ctr": 2.33,
-          "cvr": 5.2,
-          "cpa": 27915,
-          "purchases": 93.0,
-          "hook_rate": 31.9,
-          "hold_rate": 40.9,
-          "play50": null,
-          "completion": null,
-          "ret_curve": [
-            100,
-            64,
-            39,
-            33,
-            28,
-            25,
-            22,
-            20,
-            18,
-            17,
-            16,
-            16,
-            15,
-            15,
-            14,
-            17,
-            9,
-            7,
-            8,
-            3,
-            0,
-            0
-          ]
-        }
-      },
-      "demo": {
-        "source": "meta",
-        "pur_total": 93,
-        "imp_total": 76909,
-        "buckets": [
-          {
-            "age": "18-24",
-            "gender": "female",
-            "pur": 3,
-            "imp": 3309
-          },
-          {
-            "age": "18-24",
-            "gender": "male",
-            "pur": 1,
-            "imp": 1961
-          },
-          {
-            "age": "18-24",
-            "gender": "unknown",
-            "pur": 0,
-            "imp": 39
-          },
-          {
-            "age": "25-34",
-            "gender": "female",
-            "pur": 5,
-            "imp": 8973
-          },
-          {
-            "age": "25-34",
-            "gender": "male",
-            "pur": 3,
-            "imp": 4606
-          },
-          {
-            "age": "25-34",
-            "gender": "unknown",
-            "pur": 0,
-            "imp": 40
-          },
-          {
-            "age": "35-44",
-            "gender": "female",
-            "pur": 28,
-            "imp": 15711
-          },
-          {
-            "age": "35-44",
-            "gender": "male",
-            "pur": 7,
-            "imp": 8826
-          },
-          {
-            "age": "35-44",
-            "gender": "unknown",
-            "pur": 0,
-            "imp": 69
-          },
-          {
-            "age": "45-54",
-            "gender": "female",
-            "pur": 17,
-            "imp": 15686
-          },
-          {
-            "age": "45-54",
-            "gender": "male",
-            "pur": 8,
-            "imp": 7522
-          },
-          {
-            "age": "45-54",
-            "gender": "unknown",
-            "pur": 0,
-            "imp": 72
-          },
-          {
-            "age": "55-64",
-            "gender": "female",
-            "pur": 13,
-            "imp": 6321
-          },
-          {
-            "age": "55-64",
-            "gender": "male",
-            "pur": 4,
-            "imp": 2364
-          },
-          {
-            "age": "55-64",
-            "gender": "unknown",
-            "pur": 0,
-            "imp": 22
-          },
-          {
-            "age": "65+",
-            "gender": "female",
-            "pur": 1,
-            "imp": 757
-          },
-          {
-            "age": "65+",
-            "gender": "male",
-            "pur": 2,
-            "imp": 629
-          },
-          {
-            "age": "65+",
-            "gender": "unknown",
-            "pur": 0,
-            "imp": 2
-          },
-          {
-            "age": "Unknown",
-            "gender": "unknown",
-            "pur": 1,
-            "imp": 0
-          }
-        ]
-      },
-      "duration": 41.2,
-      "frames": [
-        "f00_0.1s.jpg",
-        "f01_0.3s.jpg",
-        "f02_1.0s.jpg",
-        "f03_2.0s.jpg",
-        "f04_3.0s.jpg",
-        "f05_3.9s.jpg",
-        "f06_5.9s.jpg",
-        "f07_7.9s.jpg",
-        "f08_9.8s.jpg",
-        "f09_11.8s.jpg",
-        "f10_13.7s.jpg",
-        "f11_15.7s.jpg",
-        "f12_17.7s.jpg",
-        "f13_19.6s.jpg",
-        "f14_21.6s.jpg",
-        "f15_23.6s.jpg",
-        "f16_25.5s.jpg",
-        "f17_27.5s.jpg",
-        "f18_29.5s.jpg",
-        "f19_31.4s.jpg",
-        "f20_33.4s.jpg",
-        "f21_35.3s.jpg",
-        "f22_37.3s.jpg",
-        "f23_39.3s.jpg",
-        "f24_41.1s.jpg"
-      ],
-      "frame_times": [
-        0.1,
-        0.3,
-        1.0,
-        2.0,
-        3.0,
-        3.9,
-        5.9,
-        7.9,
-        9.8,
-        11.8,
-        13.7,
-        15.7,
-        17.7,
-        19.6,
-        21.6,
-        23.6,
-        25.5,
-        27.5,
-        29.5,
-        31.4,
-        33.4,
-        35.3,
-        37.3,
-        39.3,
-        41.1
-      ],
-      "transcript": "올해 통틀어 가장 크게 따끔 BULF 히든 링크 플러스입니다 국가대표가 선택한 뱃살 관리 압도적 1위 뱃살 찹쯥기 아쿠스터가 누적 판매 150만 개 돌파 기념으로 이번 BULF 유품 맞을 싹 뺀 공장 출고가로 풀려요 까다롭기로 소문난 동양인 체형 데이터 100만 개를 정리를 분석해 특수 제작한 115도 황금 각도 아쿠스터 한 번 비틀 때마다 옆구리 근육 6겹이 층층이 조여지면서 단 몇 번의 회전만으로 느슨해진 속팔력이 차오른다는데 이제 이거 하나면 구겨진 삼겹 뱃살? 개미얼이 되는 건 시간 문제죠 대신 구매할 때 주의사항 권만 대충 뺏긴 짭쿠스터 사면 곧 날리고 허리까지 박살 나니까 발판각 1도까지 진심인 오리지날 뱃살 찹쯥기 아쿠스터를 사셔야 해요 이 히든 링크 발견하신 분들 지금 사면 앉은 자리에서 4만원 버시는 거니까 이 압도적인 혜택 빨리 받아가세요",
-      "analyzed": true,
-      "base": {
-        "hook_type": "시크릿 링크 유출형",
-        "first_3s": "선글라스 낀 의인화 아큐스터가 무대에서 '잠깐!!!' + '블프 비밀링크 유출 사상최초 공장 출고가'",
-        "appeal_angle": "뱃살·옆구리 + 블프 가격",
-        "cta": "히든 링크 발견한 분들 지금 사면 4만원 버는 것",
-        "keywords": [
-          "블프",
-          "히든링크",
-          "공장 출고가",
-          "누적 150만개",
-          "115도 황금각도",
-          "4만원 할인"
-        ]
-      },
-      "audio": {
-        "opening_line": "올해 통틀어 가장 크게 따끔 BULF 히든 링크 풀립니다",
-        "voice_style": "AI 내레이션(하이텐션)",
-        "narration_mode": "보이스오버 오퍼형"
-      },
-      "visual": {
-        "format": "AI 3D 의인화 캐릭터+제품 스펙 카드",
-        "mechanism_viz": "115도 각도·옆구리 근육 6겹 조임 설명",
-        "before_after": "없음",
-        "subtitle_style": "상단 고정 오퍼 헤더+중앙 자막"
-      },
-      "target": {
-        "gender": "여성",
-        "age": "30·40대",
-        "segment": "뱃살 관리·할인 대기층",
-        "appeal_axis": "가격 이득·희소성"
-      },
-      "trust": {
-        "evidence": "누적 150만개, 체형 데이터 100만개, 국가대표 선택",
-        "refund": "없음",
-        "discount": "공장 출고가·4만원 할인",
-        "compliance": "국가대표 선택·데이터 수치 근거 확인 필요, 타사 '짭쿠스터' 비방 표현 주의"
-      },
-      "one_liner": "블프 시즌에 '비밀링크 유출' 프레임으로 할인을 특종처럼 포장하고, 캐릭터·황금각도로 제품 정체성까지 짧게 챙긴 오퍼형.",
-      "why": "시즌 오퍼를 희소성 서사로 감싸 짧은 길이 안에 '지금 사야 할 이유'를 선명하게 줌. 시즌 종료 후엔 수명 짧음."
-    },
-    {
       "key": "tw학창시절왕따Ⅰ_AN",
       "rank_note": "top",
-      "roas": 1.73,
-      "spend": 645486.0,
-      "ctr": 2.48,
-      "cvr": 4.94,
-      "cpa": 30737,
-      "purchases": 21.0,
-      "real_rev": 1243300,
-      "real_orders": 23,
-      "real_spend": 645486.0,
-      "real_roas": 1.93,
+      "roas": 1.93,
+      "spend": 979282.0,
+      "ctr": 2.73,
+      "cvr": 4.89,
+      "cpa": 27979,
+      "purchases": 35.0,
+      "real_rev": 1471800,
+      "real_orders": 27,
+      "real_spend": 979282.0,
+      "real_roas": 1.5,
       "platforms": [
         "meta"
       ],
       "platform_metrics": {
         "meta": {
-          "spend": 645486.0,
-          "revenue": 1119600.0,
-          "roas": 1.73,
-          "ctr": 2.48,
-          "cvr": 4.94,
-          "cpa": 30737,
-          "purchases": 21.0,
-          "hook_rate": 52.9,
-          "hold_rate": 43.3,
+          "spend": 979282.0,
+          "revenue": 1890900.0,
+          "roas": 1.93,
+          "ctr": 2.73,
+          "cvr": 4.89,
+          "cpa": 27979,
+          "purchases": 35.0,
+          "hook_rate": 53.8,
+          "hold_rate": 44.7,
           "play50": null,
           "completion": null,
           "ret_curve": [
             100,
-            89,
-            65,
-            54,
+            90,
+            66,
+            55,
             47,
-            41,
+            42,
             38,
             36,
             34,
+            33,
             32,
-            31,
+            28,
             27,
-            26,
-            24,
+            25,
+            25,
             24,
             23,
-            22,
-            17,
-            17,
+            19,
+            18,
+            16,
             15,
-            14,
-            14
+            15
           ]
         }
       },
       "demo": {
         "source": "meta",
-        "pur_total": 21,
-        "imp_total": 17118,
+        "pur_total": 35,
+        "imp_total": 26255,
         "buckets": [
           {
             "age": "18-24",
             "gender": "female",
-            "pur": 3,
-            "imp": 973
+            "pur": 2,
+            "imp": 1404
           },
           {
             "age": "18-24",
             "gender": "male",
             "pur": 0,
-            "imp": 58
+            "imp": 70
           },
           {
             "age": "18-24",
             "gender": "unknown",
             "pur": 0,
-            "imp": 5
+            "imp": 8
           },
           {
             "age": "25-34",
             "gender": "female",
             "pur": 7,
-            "imp": 4419
+            "imp": 8069
           },
           {
             "age": "25-34",
             "gender": "male",
-            "pur": 1,
-            "imp": 409
+            "pur": 2,
+            "imp": 556
           },
           {
             "age": "25-34",
             "gender": "unknown",
             "pur": 0,
-            "imp": 9
+            "imp": 24
           },
           {
             "age": "35-44",
             "gender": "female",
-            "pur": 6,
-            "imp": 5901
+            "pur": 12,
+            "imp": 9575
           },
           {
             "age": "35-44",
             "gender": "male",
-            "pur": 0,
+            "pur": 3,
             "imp": 951
           },
           {
             "age": "35-44",
             "gender": "unknown",
             "pur": 0,
-            "imp": 27
+            "imp": 56
           },
           {
             "age": "45-54",
+            "gender": "female",
+            "pur": 4,
+            "imp": 4127
+          },
+          {
+            "age": "45-54",
+            "gender": "male",
+            "pur": 2,
+            "imp": 519
+          },
+          {
+            "age": "45-54",
+            "gender": "unknown",
+            "pur": 0,
+            "imp": 25
+          },
+          {
+            "age": "55-64",
             "gender": "female",
             "pur": 3,
-            "imp": 3052
-          },
-          {
-            "age": "45-54",
-            "gender": "male",
-            "pur": 0,
-            "imp": 562
-          },
-          {
-            "age": "45-54",
-            "gender": "unknown",
-            "pur": 0,
-            "imp": 18
-          },
-          {
-            "age": "55-64",
-            "gender": "female",
-            "pur": 1,
-            "imp": 605
+            "imp": 734
           },
           {
             "age": "55-64",
             "gender": "male",
             "pur": 0,
-            "imp": 98
+            "imp": 88
           },
           {
             "age": "55-64",
             "gender": "unknown",
             "pur": 0,
-            "imp": 2
+            "imp": 4
           },
           {
             "age": "65+",
             "gender": "female",
             "pur": 0,
-            "imp": 22
+            "imp": 38
           },
           {
             "age": "65+",
             "gender": "male",
             "pur": 0,
-            "imp": 7
+            "imp": 6
+          },
+          {
+            "age": "65+",
+            "gender": "unknown",
+            "pur": 0,
+            "imp": 1
           }
         ]
       },
@@ -1780,71 +2263,71 @@
     {
       "key": "tw단톡오발송Ⅰ_AN",
       "rank_note": "top",
-      "roas": 1.63,
-      "spend": 1306584.0,
-      "ctr": 3.39,
-      "cvr": 3.47,
-      "cpa": 31023,
-      "purchases": 42.11673,
-      "real_rev": 2017800,
-      "real_orders": 40,
-      "real_spend": 1306584.0,
-      "real_roas": 1.54,
+      "roas": 1.9,
+      "spend": 1453402.0,
+      "ctr": 3.97,
+      "cvr": 4.22,
+      "cpa": 26372,
+      "purchases": 55.112156,
+      "real_rev": 2502800,
+      "real_orders": 50,
+      "real_spend": 1453402.0,
+      "real_roas": 1.72,
       "platforms": [
         "google",
         "meta"
       ],
       "platform_metrics": {
         "google": {
-          "spend": 36226.0,
-          "revenue": 137759.0,
-          "roas": 3.8,
-          "ctr": 0.99,
-          "cvr": 3.16,
-          "cpa": 17114,
-          "purchases": 2.11673,
+          "spend": 2629.0,
+          "revenue": 8815.0,
+          "roas": 3.35,
+          "ctr": 0.66,
+          "cvr": 2.8,
+          "cpa": 23441,
+          "purchases": 0.112156,
           "hook_rate": null,
           "hold_rate": null,
-          "play50": 17.0,
-          "completion": 9.6,
+          "play50": 20.3,
+          "completion": 12.0,
           "ret_curve": [
             100.0,
-            23.8,
-            17.0,
-            13.9,
-            9.6
+            26.8,
+            20.3,
+            16.7,
+            12.0
           ]
         },
         "meta": {
-          "spend": 1270358.0,
-          "revenue": 1986900.0,
-          "roas": 1.56,
-          "ctr": 3.95,
-          "cvr": 3.48,
-          "cpa": 31759,
-          "purchases": 40.0,
-          "hook_rate": 56.9,
-          "hold_rate": 59.5,
+          "spend": 1450773.0,
+          "revenue": 2746300.0,
+          "roas": 1.89,
+          "ctr": 4.03,
+          "cvr": 4.22,
+          "cpa": 26378,
+          "purchases": 55.0,
+          "hook_rate": 57.7,
+          "hold_rate": 60.1,
           "play50": null,
           "completion": null,
           "ret_curve": [
             100,
-            86,
+            85,
             66,
             58,
             54,
             47,
             44,
-            43,
+            42,
             41,
             40,
-            39,
+            40,
             38,
             38,
             37,
             36,
-            35,
-            28,
+            36,
+            29,
             21,
             20,
             16,
@@ -1855,116 +2338,116 @@
       },
       "demo": {
         "source": "meta",
-        "pur_total": 40,
-        "imp_total": 29059,
+        "pur_total": 55,
+        "imp_total": 32272,
         "buckets": [
           {
             "age": "18-24",
             "gender": "female",
             "pur": 4,
-            "imp": 1688
+            "imp": 2105
           },
           {
             "age": "18-24",
             "gender": "male",
             "pur": 0,
-            "imp": 122
+            "imp": 128
           },
           {
             "age": "18-24",
             "gender": "unknown",
             "pur": 0,
-            "imp": 21
+            "imp": 28
           },
           {
             "age": "25-34",
             "gender": "female",
-            "pur": 9,
-            "imp": 8638
+            "pur": 12,
+            "imp": 9305
           },
           {
             "age": "25-34",
             "gender": "male",
-            "pur": 0,
-            "imp": 615
+            "pur": 2,
+            "imp": 453
           },
           {
             "age": "25-34",
             "gender": "unknown",
             "pur": 0,
-            "imp": 63
+            "imp": 82
           },
           {
             "age": "35-44",
             "gender": "female",
-            "pur": 15,
-            "imp": 9393
+            "pur": 20,
+            "imp": 10199
           },
           {
             "age": "35-44",
-            "gender": "male",
-            "pur": 0,
-            "imp": 1360
-          },
-          {
-            "age": "35-44",
-            "gender": "unknown",
-            "pur": 0,
-            "imp": 76
-          },
-          {
-            "age": "45-54",
-            "gender": "female",
-            "pur": 6,
-            "imp": 4906
-          },
-          {
-            "age": "45-54",
-            "gender": "male",
-            "pur": 0,
-            "imp": 903
-          },
-          {
-            "age": "45-54",
-            "gender": "unknown",
-            "pur": 1,
-            "imp": 36
-          },
-          {
-            "age": "55-64",
-            "gender": "female",
-            "pur": 3,
-            "imp": 942
-          },
-          {
-            "age": "55-64",
             "gender": "male",
             "pur": 1,
-            "imp": 204
+            "imp": 840
+          },
+          {
+            "age": "35-44",
+            "gender": "unknown",
+            "pur": 0,
+            "imp": 110
+          },
+          {
+            "age": "45-54",
+            "gender": "female",
+            "pur": 10,
+            "imp": 6417
+          },
+          {
+            "age": "45-54",
+            "gender": "male",
+            "pur": 0,
+            "imp": 705
+          },
+          {
+            "age": "45-54",
+            "gender": "unknown",
+            "pur": 0,
+            "imp": 73
+          },
+          {
+            "age": "55-64",
+            "gender": "female",
+            "pur": 4,
+            "imp": 1443
+          },
+          {
+            "age": "55-64",
+            "gender": "male",
+            "pur": 1,
+            "imp": 241
           },
           {
             "age": "55-64",
             "gender": "unknown",
             "pur": 0,
-            "imp": 13
+            "imp": 14
           },
           {
             "age": "65+",
             "gender": "female",
             "pur": 1,
-            "imp": 64
+            "imp": 110
           },
           {
             "age": "65+",
             "gender": "male",
             "pur": 0,
-            "imp": 13
+            "imp": 16
           },
           {
             "age": "65+",
             "gender": "unknown",
             "pur": 0,
-            "imp": 2
+            "imp": 3
           }
         ]
       },
@@ -2071,27 +2554,27 @@
     {
       "key": "tw이혼사유Ⅰ_AN",
       "rank_note": "bottom",
-      "roas": 1.5,
-      "spend": 982147.0,
-      "ctr": 3.53,
-      "cvr": 3.49,
-      "cpa": 33867,
-      "purchases": 29.0,
-      "real_rev": 1184500,
+      "roas": 1.61,
+      "spend": 972751.0,
+      "ctr": 3.86,
+      "cvr": 3.53,
+      "cpa": 31379,
+      "purchases": 31.0,
+      "real_rev": 1155600,
       "real_orders": 23,
-      "real_spend": 982147.0,
-      "real_roas": 1.21,
+      "real_spend": 972751.0,
+      "real_roas": 1.19,
       "platforms": [
         "meta",
         "tiktok"
       ],
       "platform_metrics": {
         "tiktok": {
-          "spend": 46.0,
+          "spend": 524.0,
           "revenue": 0.0,
           "roas": 0.0,
-          "ctr": 0.0,
-          "cvr": null,
+          "ctr": 3.7,
+          "cvr": 0.0,
           "cpa": null,
           "purchases": 0.0,
           "hook_rate": null,
@@ -2101,95 +2584,95 @@
           "ret_curve": null
         },
         "meta": {
-          "spend": 982101.0,
-          "revenue": 1470900.0,
-          "roas": 1.5,
-          "ctr": 3.53,
-          "cvr": 3.49,
-          "cpa": 33866,
-          "purchases": 29.0,
-          "hook_rate": 58.9,
-          "hold_rate": 47.7,
+          "spend": 972227.0,
+          "revenue": 1569700.0,
+          "roas": 1.61,
+          "ctr": 3.86,
+          "cvr": 3.54,
+          "cpa": 31362,
+          "purchases": 31.0,
+          "hook_rate": 61.4,
+          "hold_rate": 47.0,
           "play50": null,
           "completion": null,
           "ret_curve": [
             100,
-            91,
-            72,
-            61,
-            53,
-            49,
-            46,
-            43,
-            40,
-            36,
-            34,
+            92,
+            75,
+            64,
+            56,
+            51,
+            48,
+            44,
+            41,
+            37,
+            35,
+            33,
             32,
             31,
-            30,
-            30,
-            30,
-            28,
-            26,
-            22,
-            19,
-            17,
+            31,
+            31,
+            29,
+            27,
+            23,
+            20,
+            18,
             17
           ]
         }
       },
       "demo": {
         "source": "meta",
-        "pur_total": 29,
-        "imp_total": 23563,
+        "pur_total": 31,
+        "imp_total": 22719,
         "buckets": [
           {
             "age": "18-24",
             "gender": "female",
-            "pur": 0,
-            "imp": 267
+            "pur": 2,
+            "imp": 240
           },
           {
             "age": "18-24",
             "gender": "male",
             "pur": 0,
-            "imp": 57
+            "imp": 49
           },
           {
             "age": "18-24",
             "gender": "unknown",
             "pur": 0,
-            "imp": 4
+            "imp": 3
           },
           {
             "age": "25-34",
             "gender": "female",
-            "pur": 1,
-            "imp": 1899
+            "pur": 2,
+            "imp": 1469
           },
           {
             "age": "25-34",
             "gender": "male",
-            "pur": 1,
-            "imp": 216
+            "pur": 0,
+            "imp": 183
           },
           {
             "age": "25-34",
             "gender": "unknown",
             "pur": 0,
-            "imp": 27
+            "imp": 26
           },
           {
             "age": "35-44",
             "gender": "female",
-            "pur": 10,
-            "imp": 6426
+            "pur": 12,
+            "imp": 6352
           },
           {
             "age": "35-44",
             "gender": "male",
-            "pur": 0,
-            "imp": 789
+            "pur": 1,
+            "imp": 502
           },
           {
             "age": "35-44",
@@ -2200,50 +2683,50 @@
           {
             "age": "45-54",
             "gender": "female",
-            "pur": 11,
-            "imp": 8032
+            "pur": 10,
+            "imp": 8259
           },
           {
             "age": "45-54",
             "gender": "male",
             "pur": 0,
-            "imp": 975
+            "imp": 714
           },
           {
             "age": "45-54",
             "gender": "unknown",
             "pur": 0,
-            "imp": 73
+            "imp": 76
           },
           {
             "age": "55-64",
             "gender": "female",
-            "pur": 6,
-            "imp": 3857
+            "pur": 4,
+            "imp": 3973
           },
           {
             "age": "55-64",
             "gender": "male",
             "pur": 0,
-            "imp": 436
+            "imp": 393
           },
           {
             "age": "55-64",
             "gender": "unknown",
             "pur": 0,
-            "imp": 27
+            "imp": 30
           },
           {
             "age": "65+",
             "gender": "female",
             "pur": 0,
-            "imp": 302
+            "imp": 276
           },
           {
             "age": "65+",
             "gender": "male",
             "pur": 0,
-            "imp": 45
+            "imp": 43
           },
           {
             "age": "65+",
